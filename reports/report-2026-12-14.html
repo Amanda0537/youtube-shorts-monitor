@@ -1,0 +1,3124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Shorts 爆款日报 | 2026-12-14</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0f0f0f; color: #e8e8e8; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+.header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); padding: 30px 20px; text-align: center; }
+.header h1 { font-size: 28px; color: #fff; margin-bottom: 8px; }
+.header .date { color: #8b95a5; font-size: 16px; }
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; padding: 20px; max-width: 1400px; margin: 0 auto; }
+.summary-card { background: #1a1a1a; border-radius: 12px; padding: 20px; text-align: center; border: 1px solid #2a2a2a; }
+.summary-card .num { font-size: 32px; font-weight: 700; color: #ff4444; }
+.summary-card .label { color: #888; font-size: 14px; margin-top: 5px; }
+.section { max-width: 1400px; margin: 20px auto; padding: 0 20px; }
+.section-title { font-size: 20px; font-weight: 600; margin-bottom: 15px; display: flex; align-items: center; gap: 8px; }
+.stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 30px; }
+.stats-box { background: #1a1a1a; border-radius: 12px; padding: 20px; border: 1px solid #2a2a2a; }
+.stat-bar { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.stat-label { min-width: 100px; font-size: 13px; color: #aaa; text-align: right; }
+.bar-bg { flex: 1; background: #2a2a2a; border-radius: 4px; height: 20px; overflow: hidden; }
+.bar-fill { height: 100%; background: linear-gradient(90deg, #ff4444, #ff6b6b); border-radius: 4px; transition: width 0.5s; }
+.hook-fill { background: linear-gradient(90deg, #4ecdc4, #44bd9e) !important; }
+.stat-count { min-width: 30px; font-size: 13px; color: #fff; font-weight: 600; }
+.filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+.filter-btn { background: #2a2a2a; border: 1px solid #3a3a3a; color: #ccc; padding: 8px 16px; border-radius: 20px; cursor: pointer; font-size: 13px; transition: all 0.2s; }
+.filter-btn:hover, .filter-btn.active { background: #ff4444; color: #fff; border-color: #ff4444; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
+.card { background: #1a1a1a; border-radius: 12px; overflow: hidden; border: 1px solid #2a2a2a; transition: transform 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 25px rgba(0,0,0,0.5); }
+.card.recommended { border: 2px solid #ff4444; position: relative; }
+.card.recommended::before { content: "⭐ 重点推荐"; position: absolute; top: 10px; left: 10px; background: #ff4444; color: #fff; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 600; z-index: 10; }
+.thumb-wrap { position: relative; cursor: pointer; }
+.thumb-wrap img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.play-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 60px; height: 60px; background: rgba(0,0,0,0.7); border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
+.play-btn::after { content: ""; border-left: 20px solid #fff; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px; }
+.thumb-wrap:hover .play-btn { background: rgba(255,68,68,0.9); }
+.rank-badge { position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,0.8); color: #fff; padding: 4px 10px; border-radius: 4px; font-weight: 700; font-size: 14px; }
+.card-body { padding: 15px; }
+.card-title { font-size: 14px; font-weight: 600; line-height: 1.4; margin-bottom: 8px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.card-title a { color: #e8e8e8; text-decoration: none; }
+.card-title a:hover { color: #ff4444; }
+.channel { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.channel img { width: 24px; height: 24px; border-radius: 50%; }
+.channel-name { color: #888; font-size: 13px; }
+.metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 10px; }
+.metric { font-size: 12px; color: #888; }
+.metric .val { color: #fff; font-weight: 600; }
+.metric.hot .val { color: #ff4444; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+.tag { font-size: 11px; padding: 3px 8px; border-radius: 10px; }
+.tag-niche { background: #1e3a5f; color: #5dade2; }
+.tag-hook { background: #1a3d2e; color: #4ecdc4; }
+.tag-char { background: #3d1a3d; color: #c39bd3; }
+.tag-lang { background: #3d3d1a; color: #f0e68c; }
+.tag-prod { background: #3d2a1a; color: #e8a87c; }
+.tag-ai { background: #2d1a1a; color: #ff6b6b; }
+.reasons { font-size: 11px; color: #ff6b6b; line-height: 1.5; padding: 8px; background: rgba(255,68,68,0.1); border-radius: 6px; margin-top: 8px; }
+.links { display: flex; gap: 8px; margin-top: 10px; }
+.link-btn { font-size: 12px; color: #5dade2; text-decoration: none; padding: 4px 10px; border: 1px solid #5dade2; border-radius: 4px; transition: all 0.2s; }
+.link-btn:hover { background: #5dade2; color: #000; }
+.footer { text-align: center; padding: 30px; color: #555; font-size: 13px; margin-top: 30px; }
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: 1fr; }
+  .summary { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>📊 YouTube Shorts 爆款日报</h1>
+  <div class="date">2026-12-14 | Top 97 Shorts 分析</div>
+</div>
+
+<div class="summary">
+  <div class="summary-card"><div class="num">97</div><div class="label">上榜视频</div></div>
+  <div class="summary-card"><div class="num">54</div><div class="label">重点推荐</div></div>
+  <div class="summary-card"><div class="num">42M</div><div class="label">平均播放量</div></div>
+  <div class="summary-card"><div class="num">14</div><div class="label">涉及赛道</div></div>
+</div>
+
+<div class="section">
+  <div class="section-title">📈 数据分布</div>
+  <div class="stats-grid">
+    <div class="stats-box">
+      <h3 style="margin-bottom:12px;font-size:15px;color:#ff6b6b;">赛道分布</h3>
+      <div class="stat-bar"><span class="stat-label">搞笑/整蛊</span><div class="bar-bg"><div class="bar-fill" style="width:100.0%"></div></div><span class="stat-count">23</span></div>
+<div class="stat-bar"><span class="stat-label">其他</span><div class="bar-bg"><div class="bar-fill" style="width:73.91304347826086%"></div></div><span class="stat-count">17</span></div>
+<div class="stat-bar"><span class="stat-label">故事/剧情</span><div class="bar-bg"><div class="bar-fill" style="width:73.91304347826086%"></div></div><span class="stat-count">17</span></div>
+<div class="stat-bar"><span class="stat-label">动物/宠物</span><div class="bar-bg"><div class="bar-fill" style="width:52.17391304347826%"></div></div><span class="stat-count">12</span></div>
+<div class="stat-bar"><span class="stat-label">对比/排行</span><div class="bar-bg"><div class="bar-fill" style="width:30.434782608695656%"></div></div><span class="stat-count">7</span></div>
+<div class="stat-bar"><span class="stat-label">情感/治愈</span><div class="bar-bg"><div class="bar-fill" style="width:17.391304347826086%"></div></div><span class="stat-count">4</span></div>
+<div class="stat-bar"><span class="stat-label">手工/创意</span><div class="bar-bg"><div class="bar-fill" style="width:17.391304347826086%"></div></div><span class="stat-count">4</span></div>
+<div class="stat-bar"><span class="stat-label">游戏</span><div class="bar-bg"><div class="bar-fill" style="width:13.043478260869565%"></div></div><span class="stat-count">3</span></div>
+<div class="stat-bar"><span class="stat-label">美食</span><div class="bar-bg"><div class="bar-fill" style="width:13.043478260869565%"></div></div><span class="stat-count">3</span></div>
+<div class="stat-bar"><span class="stat-label">脑洞/假设</span><div class="bar-bg"><div class="bar-fill" style="width:8.695652173913043%"></div></div><span class="stat-count">2</span></div>
+
+    </div>
+    <div class="stats-box">
+      <h3 style="margin-bottom:12px;font-size:15px;color:#4ecdc4;">钩子类型分布</h3>
+      <div class="stat-bar"><span class="stat-label">无明显钩子</span><div class="bar-bg"><div class="bar-fill hook-fill" style="width:100.0%"></div></div><span class="stat-count">48</span></div>
+<div class="stat-bar"><span class="stat-label">纯表情/标签</span><div class="bar-bg"><div class="bar-fill hook-fill" style="width:54.166666666666664%"></div></div><span class="stat-count">26</span></div>
+<div class="stat-bar"><span class="stat-label">对比对决</span><div class="bar-bg"><div class="bar-fill hook-fill" style="width:14.583333333333334%"></div></div><span class="stat-count">7</span></div>
+<div class="stat-bar"><span class="stat-label">第三人称搞笑</span><div class="bar-bg"><div class="bar-fill hook-fill" style="width:10.416666666666668%"></div></div><span class="stat-count">5</span></div>
+<div class="stat-bar"><span class="stat-label">震惊/夸张</span><div class="bar-bg"><div class="bar-fill hook-fill" style="width:8.333333333333332%"></div></div><span class="stat-count">4</span></div>
+<div class="stat-bar"><span class="stat-label">反转/等结尾</span><div class="bar-bg"><div class="bar-fill hook-fill" style="width:6.25%"></div></div><span class="stat-count">3</span></div>
+<div class="stat-bar"><span class="stat-label">教程/方法</span><div class="bar-bg"><div class="bar-fill hook-fill" style="width:4.166666666666666%"></div></div><span class="stat-count">2</span></div>
+<div class="stat-bar"><span class="stat-label">叙事型</span><div class="bar-bg"><div class="bar-fill hook-fill" style="width:4.166666666666666%"></div></div><span class="stat-count">2</span></div>
+
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">🎬 完整排行榜</div>
+  <div class="filters">
+    <button class="filter-btn active" onclick="filterCards('all')">全部</button>
+    <button class="filter-btn" onclick="filterCards('recommended')">⭐ 仅推荐</button>
+    <button class="filter-btn" onclick="filterCards('high-ai')">🤖 AI适配≥80</button>
+    <button class="filter-btn" onclick="filterCards('en')">🌍 英文/全球</button>
+    <button class="filter-btn" onclick="filterCards('small')">🚀 小频道爆款</button>
+  </div>
+  <div class="grid" id="videoGrid">
+    
+<div class="card recommended" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="146000" data-virality="1012.6">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/LuBDNW3OSu8','_blank')">
+    <img src="https://i.ytimg.com/vi/LuBDNW3OSu8/maxresdefault.jpg" alt="#funny #chihuahua" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/LuBDNW3OSu8/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#1</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/LuBDNW3OSu8" target="_blank">#funny #chihuahua</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/sUSmSfqUgPlAeW1Dqy4YdizlBdKx5x0hvLiJZq6XYJgFKlzN8LixJqaUpF0oO6h_QWbPy3To=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">MAHMUD TALUKDAR</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">147.8M</span> 播放</div>
+      <div class="metric"><span class="val">146.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1012.6x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.58%</span> 互动率</div>
+      <div class="metric"><span class="val">855.4K</span> 点赞</div>
+      <div class="metric"><span class="val">7天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(1012.6x)；英文/全球市场 + 高播放(147M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/LuBDNW3OSu8" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@mahmudtalukdari/videos/LuBDNW3OSu8" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="132000" data-virality="946.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/Kv1SS4AC1f8','_blank')">
+    <img src="https://i.ytimg.com/vi/Kv1SS4AC1f8/maxresdefault.jpg" alt="Butterfly wings #dog #dogshorts #dogvideos" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/Kv1SS4AC1f8/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#2</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/Kv1SS4AC1f8" target="_blank">Butterfly wings #dog #dogshorts #dogvideos</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/A6lQCjJ_Pnb1DO7tNlDXtyHRB0jkdu-7S9CDf26WEADkqzpWln0MOno47q8Td8Fze06SP6c7=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">FlarynWings</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">125.0M</span> 播放</div>
+      <div class="metric"><span class="val">132.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">946.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.52%</span> 互动率</div>
+      <div class="metric"><span class="val">641.3K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">狗狗人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(946.7x)；英文/全球市场 + 高播放(124M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/Kv1SS4AC1f8" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@flarynwings/videos/Kv1SS4AC1f8" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="1170000" data-virality="70.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/NqKHp09ywF4','_blank')">
+    <img src="https://i.ytimg.com/vi/NqKHp09ywF4/maxresdefault.jpg" alt="Ranking Funniest Dogs Moments 😂" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/NqKHp09ywF4/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#3</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/NqKHp09ywF4" target="_blank">Ranking Funniest Dogs Moments 😂</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/egWMorpBgQ1wVhVbVapwk4ysqwKeWYuzmIuibZ_8bdJl6bxKyJ7OJtuRXKo4__2f_Sa_Se1M=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Pawesome Ranks</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">82.0M</span> 播放</div>
+      <div class="metric"><span class="val">1.2M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">70.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.87%</span> 互动率</div>
+      <div class="metric"><span class="val">703.1K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">狗狗人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 英文/全球市场 + 高播放(82M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/NqKHp09ywF4" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@pawesomeranks/videos/NqKHp09ywF4" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="OTH" data-lang="VI" data-ai-score="50" data-subs="73000" data-virality="969.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/9Cm2VWA0K-s','_blank')">
+    <img src="https://i.ytimg.com/vi/9Cm2VWA0K-s/maxresdefault.jpg" alt="Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX " loading="lazy" onerror="this.src='https://i.ytimg.com/vi/9Cm2VWA0K-s/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#4</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/9Cm2VWA0K-s" target="_blank">Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX </a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/K_9Ra-EdlTBOf__1-04RLEZ0uTRMs0WIbK8YSZ548_EK2D4RMF5GmwauPqI2-B_pdquhhyxe7Q=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">TêteàClaques </span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">70.8M</span> 播放</div>
+      <div class="metric"><span class="val">73.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">969.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.26%</span> 互动率</div>
+      <div class="metric"><span class="val">185.5K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">VI</span>
+<span class="tag tag-ai">AI适配:50</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝73,000, 爆款系数969.7x)；超高爆款系数(969.7x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/9Cm2VWA0K-s" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@teteaclaquesfr/videos/9Cm2VWA0K-s" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="1060000" data-virality="64.8">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/1zC47D6hae0','_blank')">
+    <img src="https://i.ytimg.com/vi/1zC47D6hae0/maxresdefault.jpg" alt="viral couple comedy video😊😍 #comedy #humorvibes #funny #love #fun #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/1zC47D6hae0/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#5</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/1zC47D6hae0" target="_blank">viral couple comedy video😊😍 #comedy #humorvibes #funny #love #fun #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/uje-FP1sOfFPkCuTjzxi8d9bGSf8qNuZJe3o__-ED1lB21RyYZc7_HufYN6hFry299ocyqxg5Gw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Sristi Misti vlog video</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">68.7M</span> 播放</div>
+      <div class="metric"><span class="val">1.1M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">64.8x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.39%</span> 互动率</div>
+      <div class="metric"><span class="val">268.6K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">情侣(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 英文/全球市场 + 高播放(68M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/1zC47D6hae0" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@sristimisti/videos/1zC47D6hae0" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="12700000" data-virality="5.9">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/JNIydty6L2A','_blank')">
+    <img src="https://i.ytimg.com/vi/JNIydty6L2A/maxresdefault.jpg" alt="#trendingonshorts #youtubeshorts #viralvideo #comedy #funny #shortvideo #laughte" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/JNIydty6L2A/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#6</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/JNIydty6L2A" target="_blank">#trendingonshorts #youtubeshorts #viralvideo #comedy #funny #shortvideo #laughte</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/yTCT9iX58gQl1AlY5eJkPck6FvpWpRgyLAiZlpOswBhBSc9JdrDmHaZdDzUtPvkkmAxwhta1aMo=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">PR PRESENTS</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">74.5M</span> 播放</div>
+      <div class="metric"><span class="val">12.7M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">5.9x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.69%</span> 互动率</div>
+      <div class="metric"><span class="val">511.4K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-hook">内容:反转/等结尾</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 英文/全球市场 + 高播放(74M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/JNIydty6L2A" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@prpresents/videos/JNIydty6L2A" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="EMO" data-lang="EN" data-ai-score="85" data-subs="264000" data-virality="238.6">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/0h792vBsa0w','_blank')">
+    <img src="https://i.ytimg.com/vi/0h792vBsa0w/maxresdefault.jpg" alt="Kitty saved  🌭🐱" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/0h792vBsa0w/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#7</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/0h792vBsa0w" target="_blank">Kitty saved  🌭🐱</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/AMgAi-b-1zndpSe7P_ipTow9lbJSO4QtEAgKL-7Qh_HA9MimTTGM9-DFKHmv1X3Ss8giouE_svA=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name"> Anka_ Gold</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">63.0M</span> 播放</div>
+      <div class="metric"><span class="val">264.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">238.6x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.73%</span> 互动率</div>
+      <div class="metric"><span class="val">456.5K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">情感/治愈</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:85</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(238.6x)；AI动画适配度高(85分)；英文/全球市场 + 高播放(62M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/0h792vBsa0w" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@anka_gold/videos/0h792vBsa0w" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="CMP" data-lang="EN" data-ai-score="100" data-subs="7700000" data-virality="9.5">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/vpOiJnBRxDQ','_blank')">
+    <img src="https://i.ytimg.com/vi/vpOiJnBRxDQ/maxresdefault.jpg" alt="Healthy vs Unhealthy Posture 🧍 | Good & Bad Habits for Kids #english #kids #pres" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/vpOiJnBRxDQ/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#8</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/vpOiJnBRxDQ" target="_blank">Healthy vs Unhealthy Posture 🧍 | Good & Bad Habits for Kids #english #kids #pres</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_nearqvG9DCXA7xifzZ5Zb_XbZv-lfFFUuLspHZ8E3mpO9A=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Milusik Lanusik</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">73.3M</span> 播放</div>
+      <div class="metric"><span class="val">7.7M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">9.5x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.5%</span> 互动率</div>
+      <div class="metric"><span class="val">369.6K</span> 点赞</div>
+      <div class="metric"><span class="val">7天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">对比/排行</span>
+<span class="tag tag-hook">钩子:对比对决</span>
+<span class="tag tag-hook">内容:教程/方法</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">ANIM</span>
+<span class="tag tag-ai">AI适配:100</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(100分)；英文/全球市场 + 高播放(73M)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/vpOiJnBRxDQ" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@milusiklanusik/videos/vpOiJnBRxDQ" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="DIY" data-lang="EN" data-ai-score="80" data-subs="160000" data-virality="481.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/VCFc0-r09Ow','_blank')">
+    <img src="https://i.ytimg.com/vi/VCFc0-r09Ow/maxresdefault.jpg" alt="I Turned Chocolates Into the CUTEST Birthday Surprise! 😍🍫 #DIYChocolateTower #Be" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/VCFc0-r09Ow/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#9</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/VCFc0-r09Ow" target="_blank">I Turned Chocolates Into the CUTEST Birthday Surprise! 😍🍫 #DIYChocolateTower #Be</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/pEte75JxuS4XfmivU7eskcjYKAint5uy2s9H8vWIZ_z8GoyGZCpjv4vel_VmdYlc8nk4hp2henc=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Inaya creates</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">77.1M</span> 播放</div>
+      <div class="metric"><span class="val">160.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">481.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.7%</span> 互动率</div>
+      <div class="metric"><span class="val">538.4K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">手工/创意</span>
+<span class="tag tag-hook">钩子:教程/方法</span>
+<span class="tag tag-hook">内容:第三人称搞笑</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:80</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(481.7x)；AI动画适配度高(80分)；英文/全球市场 + 高播放(77M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/VCFc0-r09Ow" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@inaya_irl/videos/VCFc0-r09Ow" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="GAM" data-lang="ZH" data-ai-score="85" data-subs="122000" data-virality="485.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/pQ1pNLaHT0k','_blank')">
+    <img src="https://i.ytimg.com/vi/pQ1pNLaHT0k/maxresdefault.jpg" alt="一起来跳舞吧#gta  #gta6  #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/pQ1pNLaHT0k/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#10</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/pQ1pNLaHT0k" target="_blank">一起来跳舞吧#gta  #gta6  #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/339jle8o6zWZPxuMlQq3S5wBctU3KCgxFFDE0iTaBVfL-oimWpqeO7qkDxTzz-wmVUEuwCQgxg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">GTA6-猎魔都市</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">59.2M</span> 播放</div>
+      <div class="metric"><span class="val">122.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">485.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.32%</span> 互动率</div>
+      <div class="metric"><span class="val">189.5K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">游戏</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">ZH</span>
+<span class="tag tag-ai">AI适配:85</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(485.3x)；AI动画适配度高(85分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/pQ1pNLaHT0k" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@gta6-猎魔都市/videos/pQ1pNLaHT0k" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="33900" data-virality="1751.8">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/zdQst9YYJlQ','_blank')">
+    <img src="https://i.ytimg.com/vi/zdQst9YYJlQ/maxresdefault.jpg" alt="Puppy swimming ￼🏊" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/zdQst9YYJlQ/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#11</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/zdQst9YYJlQ" target="_blank">Puppy swimming ￼🏊</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/jRrS4_ee0olMlENjSkRtT4Ii8s722xET-CDv4KxPWyeTiE3pn09x3iVekeSl0IU9Cs4obrGZrw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">MR-Thakuri55</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">59.4M</span> 播放</div>
+      <div class="metric"><span class="val">33.9K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1751.8x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.46%</span> 互动率</div>
+      <div class="metric"><span class="val">273.8K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-char">狗狗人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝33,900, 爆款系数1751.8x)；超高爆款系数(1751.8x)；英文/全球市场 + 高播放(59M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/zdQst9YYJlQ" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@mr-thakuri55/videos/zdQst9YYJlQ" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="100" data-subs="440000" data-virality="133.2">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/kjezlp7bQ0M','_blank')">
+    <img src="https://i.ytimg.com/vi/kjezlp7bQ0M/maxresdefault.jpg" alt="Ronaldo Jr And Yamal Finally Found Their True Loves 🥹 🥰" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/kjezlp7bQ0M/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#12</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/kjezlp7bQ0M" target="_blank">Ronaldo Jr And Yamal Finally Found Their True Loves 🥹 🥰</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/0WTd2AlOWl5S7_koYqacZTVO3d92RFSpLpaso6Tkkb5mnl9dxdZc18SuZt4j4cz2-9ptiXXZgQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">HeavenSentAe</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">58.6M</span> 播放</div>
+      <div class="metric"><span class="val">440.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">133.2x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.36%</span> 互动率</div>
+      <div class="metric"><span class="val">794.8K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">AI-GEN</span>
+<span class="tag tag-ai">AI适配:100</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(133.2x)；AI动画适配度高(100分)；英文/全球市场 + 高播放(58M)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/kjezlp7bQ0M" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@heavensentaep/videos/kjezlp7bQ0M" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="EMO" data-lang="VI" data-ai-score="90" data-subs="105000" data-virality="568.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/zat0XURfXYY','_blank')">
+    <img src="https://i.ytimg.com/vi/zat0XURfXYY/maxresdefault.jpg" alt="Haaland, Neymar, Mbappé & Yamal Show a Beautiful Act of Kindness ❤️⚽ #shorts #ne" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/zat0XURfXYY/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#13</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/zat0XURfXYY" target="_blank">Haaland, Neymar, Mbappé & Yamal Show a Beautiful Act of Kindness ❤️⚽ #shorts #ne</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/r-0Mj1yqCMwMxnBMU6qLL5getQ2yX7W74hdzFhGTc-z12LhUM_gTl4ZvW287FaFYmji4kC57=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Mst shithy khatun </span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">59.7M</span> 播放</div>
+      <div class="metric"><span class="val">105.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">568.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.91%</span> 互动率</div>
+      <div class="metric"><span class="val">540.3K</span> 点赞</div>
+      <div class="metric"><span class="val">7天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">情感/治愈</span>
+<span class="tag tag-char">Sonic角色(游戏/动漫IP)</span>
+<span class="tag tag-lang">VI</span>
+<span class="tag tag-prod">EDIT</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(568.3x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/zat0XURfXYY" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@mstshithykhatu/videos/zat0XURfXYY" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="EMO" data-lang="EN" data-ai-score="85" data-subs="67400" data-virality="834.8">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/l7V0UhKsO90','_blank')">
+    <img src="https://i.ytimg.com/vi/l7V0UhKsO90/maxresdefault.jpg" alt="They Turned Into SIDEWALK STATUES… Then He SPRAYED Them! 😂" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/l7V0UhKsO90/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#14</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/l7V0UhKsO90" target="_blank">They Turned Into SIDEWALK STATUES… Then He SPRAYED Them! 😂</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/hksVF00-dCbXLyDezmtmxnWLjWiws4rGqVQ0gwzzRTUbwxerDhPta4VnNJ-sRiywBaHIrtLyBxE=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Plot Riot</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">56.3M</span> 播放</div>
+      <div class="metric"><span class="val">67.4K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">834.8x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.43%</span> 互动率</div>
+      <div class="metric"><span class="val">243.2K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">情感/治愈</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:85</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝67,400, 爆款系数834.8x)；超高爆款系数(834.8x)；AI动画适配度高(85分)；英文/全球市场 + 高播放(56M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/l7V0UhKsO90" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@plotriottv/videos/l7V0UhKsO90" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="279000" data-virality="207.6">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/RgsAQ4_tlyY','_blank')">
+    <img src="https://i.ytimg.com/vi/RgsAQ4_tlyY/maxresdefault.jpg" alt="Togi gives his barber $10,000❤️ #togi" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/RgsAQ4_tlyY/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#15</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/RgsAQ4_tlyY" target="_blank">Togi gives his barber $10,000❤️ #togi</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/UUjHgMAO2b3mkMXEGiFJbvhomkORzNNNbfaIX5Y7QrOaSZeYMXUHyzS1vIkCWfgI57p9LHeSOj0=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">TOGI Vlogs</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">57.9M</span> 播放</div>
+      <div class="metric"><span class="val">279.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">207.6x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.42%</span> 互动率</div>
+      <div class="metric"><span class="val">822.6K</span> 点赞</div>
+      <div class="metric"><span class="val">7天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(207.6x)；英文/全球市场 + 高播放(57M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/RgsAQ4_tlyY" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@togivlogs/videos/RgsAQ4_tlyY" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="13000000" data-virality="4.2">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/yhmlFat7SgM','_blank')">
+    <img src="https://i.ytimg.com/vi/yhmlFat7SgM/maxresdefault.jpg" alt="Garrafa Falsa" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/yhmlFat7SgM/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#16</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/yhmlFat7SgM" target="_blank">Garrafa Falsa</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/Mf7vtUB6FUXqrhDjJKI0a8XxY7vH1duEE7ddZ8YzbcE69lPBCY3UfgWIA106Dk9P0dBSq19zFQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Gabriel Janiques</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">54.3M</span> 播放</div>
+      <div class="metric"><span class="val">13.0M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">4.2x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.93%</span> 互动率</div>
+      <div class="metric"><span class="val">502.0K</span> 点赞</div>
+      <div class="metric"><span class="val">1天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    <div class="reasons">💡 英文/全球市场 + 高播放(54M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/yhmlFat7SgM" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@gabrieljaniques/videos/yhmlFat7SgM" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="97700" data-virality="547.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/-3anDEyxSN0','_blank')">
+    <img src="https://i.ytimg.com/vi/-3anDEyxSN0/maxresdefault.jpg" alt="Newborn Sweet Life, New Life 🥰❤️ #shorts #baby #newborn" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/-3anDEyxSN0/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#17</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/-3anDEyxSN0" target="_blank">Newborn Sweet Life, New Life 🥰❤️ #shorts #baby #newborn</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/nCVDdN0Ta8QM_KR6d2bIsq10aYy_ncKHmMotuoyUk14acs5O2c79JB9vxjds39KO2FSnscpO=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Jame Blaze</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">53.5M</span> 播放</div>
+      <div class="metric"><span class="val">97.7K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">547.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.46%</span> 互动率</div>
+      <div class="metric"><span class="val">238.2K</span> 点赞</div>
+      <div class="metric"><span class="val">2天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝97,700, 爆款系数547.3x)；超高爆款系数(547.3x)；AI动画适配度高(90分)；英文/全球市场 + 高播放(53M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/-3anDEyxSN0" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@jameblaze-z/videos/-3anDEyxSN0" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="WIF" data-lang="EN" data-ai-score="100" data-subs="127000" data-virality="408.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/LbOvH33xXzE','_blank')">
+    <img src="https://i.ytimg.com/vi/LbOvH33xXzE/maxresdefault.jpg" alt="Insane Comeback 💀🥶 #volleyball #volleyballplayer" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/LbOvH33xXzE/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#18</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/LbOvH33xXzE" target="_blank">Insane Comeback 💀🥶 #volleyball #volleyballplayer</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/8L3-58QIvdYCYyWK_Sm8N9pIf07bptnMJT-dbCOiI30SPi-y-3z9FBaKkEvUJQ0_OzON_yfExA=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">ACE VOLLEYBALL </span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">51.9M</span> 播放</div>
+      <div class="metric"><span class="val">127.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">408.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.51%</span> 互动率</div>
+      <div class="metric"><span class="val">262.4K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">脑洞/假设</span>
+<span class="tag tag-hook">钩子:震惊/夸张</span>
+<span class="tag tag-hook">内容:反转/等结尾</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:100</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(408.7x)；AI动画适配度高(100分)；英文/全球市场 + 高播放(51M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/LbOvH33xXzE" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@acevolleyball/videos/LbOvH33xXzE" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="AR" data-ai-score="50" data-subs="887000" data-virality="62.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/zxdVtUK__Qc','_blank')">
+    <img src="https://i.ytimg.com/vi/zxdVtUK__Qc/maxresdefault.jpg" alt="قربنا نوصل . . 😍❤️" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/zxdVtUK__Qc/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#19</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/zxdVtUK__Qc" target="_blank">قربنا نوصل . . 😍❤️</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_lhqXXrLlwzyjnk2QjwhhroNg9rkbHlKjgOS6GBgiRZSGo=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">اسامه الخولاني</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">55.6M</span> 播放</div>
+      <div class="metric"><span class="val">887.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">62.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">2.16%</span> 互动率</div>
+      <div class="metric"><span class="val">1.2M</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">AR</span>
+<span class="tag tag-ai">AI适配:50</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/zxdVtUK__Qc" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@osamaalkholani/videos/zxdVtUK__Qc" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="SPT" data-lang="EN" data-ai-score="50" data-subs="516000" data-virality="101.4">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/i5G0qYx9_kY','_blank')">
+    <img src="https://i.ytimg.com/vi/i5G0qYx9_kY/maxresdefault.jpg" alt="Discipline Doesn't Negotiate" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/i5G0qYx9_kY/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#20</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/i5G0qYx9_kY" target="_blank">Discipline Doesn't Negotiate</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/Z6jo2tSQP_6CcYlFl6pd_8U1Ccl1YsP6cr7_dqnj05K_P3XpFeuokZv9eHDjSDMXIggkfniUMw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Simply Animated</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">52.3M</span> 播放</div>
+      <div class="metric"><span class="val">516.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">101.4x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.55%</span> 互动率</div>
+      <div class="metric"><span class="val">802.8K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">体育/运动</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">ANIM</span>
+<span class="tag tag-ai">AI适配:50</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(101.4x)；英文/全球市场 + 高播放(52M)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/i5G0qYx9_kY" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@simplyanimatedvisuals/videos/i5G0qYx9_kY" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="43800000" data-virality="1.2">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/AbWPC9wN-VU','_blank')">
+    <img src="https://i.ytimg.com/vi/AbWPC9wN-VU/maxresdefault.jpg" alt="Inside the couch rooms" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/AbWPC9wN-VU/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#21</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/AbWPC9wN-VU" target="_blank">Inside the couch rooms</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_kik7i7hId8EjFMERTw3_j8ODyhoot8JF3iUJRs53htOJc=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Zach King</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">50.7M</span> 播放</div>
+      <div class="metric"><span class="val">43.8M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1.2x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.83%</span> 互动率</div>
+      <div class="metric"><span class="val">415.5K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    <div class="reasons">💡 英文/全球市场 + 高播放(50M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/AbWPC9wN-VU" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@zachking/videos/AbWPC9wN-VU" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="DIY" data-lang="EN" data-ai-score="80" data-subs="5790000" data-virality="9.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/-jOX7CtLQDc','_blank')">
+    <img src="https://i.ytimg.com/vi/-jOX7CtLQDc/maxresdefault.jpg" alt="The ultimate craftwork flex😎  #haslebhayi" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/-jOX7CtLQDc/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#22</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/-jOX7CtLQDc" target="_blank">The ultimate craftwork flex😎  #haslebhayi</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/__4fsTBi_tPS1qdPGwmqzzxmE_hnL-6gpNAv3DpApnL75M9t5yF0-xtIdL_jSwvn9LocVtB5HA=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Hasle bhayi</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">53.8M</span> 播放</div>
+      <div class="metric"><span class="val">5.8M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">9.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.09%</span> 互动率</div>
+      <div class="metric"><span class="val">584.5K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">手工/创意</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:80</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(80分)；英文/全球市场 + 高播放(53M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/-jOX7CtLQDc" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@haslebhayi/videos/-jOX7CtLQDc" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="929000" data-virality="54.6">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/4q2ikLE7060','_blank')">
+    <img src="https://i.ytimg.com/vi/4q2ikLE7060/maxresdefault.jpg" alt="the moment she lifted her hand 🥹♥️ best girl baby welcome  #shorts #shortsfeed #" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/4q2ikLE7060/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#23</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/4q2ikLE7060" target="_blank">the moment she lifted her hand 🥹♥️ best girl baby welcome  #shorts #shortsfeed #</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/Wl8_NIlusxwhgEDyKMyJam25ioicfEpJd7RIJfwHMG8urWzlM2D6jQAXaLi6hnQNyeWBxf9dHxA=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">It's About Edits</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">50.8M</span> 播放</div>
+      <div class="metric"><span class="val">929.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">54.6x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.83%</span> 互动率</div>
+      <div class="metric"><span class="val">419.8K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">钩子:震惊/夸张</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">EDIT</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(90分)；英文/全球市场 + 高播放(50M)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/4q2ikLE7060" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@itsaboutedits/videos/4q2ikLE7060" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="AR" data-ai-score="50" data-subs="986000" data-virality="51.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/FkX_TKvvLmo','_blank')">
+    <img src="https://i.ytimg.com/vi/FkX_TKvvLmo/maxresdefault.jpg" alt="انا انسان ولي احساس ✨️أتذوق الجيلي🍬" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/FkX_TKvvLmo/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#24</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/FkX_TKvvLmo" target="_blank">انا انسان ولي احساس ✨️أتذوق الجيلي🍬</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/B-1X-mY9hp7xFlXuhU0oYgzQOyBaMJ9Ntr6ZyrsVn3A1a0RSwGbU0BXGLGfPr7DFJxy4XMM9=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">يوميات غيث وسيما🔥</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">51.0M</span> 播放</div>
+      <div class="metric"><span class="val">986.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">51.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.65%</span> 互动率</div>
+      <div class="metric"><span class="val">329.4K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">AR</span>
+<span class="tag tag-ai">AI适配:50</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/FkX_TKvvLmo" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@ghaith_sima/videos/FkX_TKvvLmo" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="125000" data-virality="384.2">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/z0LhlGXRFik','_blank')">
+    <img src="https://i.ytimg.com/vi/z0LhlGXRFik/maxresdefault.jpg" alt="wait for end 😱 real and twist 🤣#funny #shorts #comedy #trending" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/z0LhlGXRFik/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#25</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/z0LhlGXRFik" target="_blank">wait for end 😱 real and twist 🤣#funny #shorts #comedy #trending</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/Nze4irOA5-kRCydUgKc4kEQUmBlnIYX0U3S1YgIX_A6ryxfW-Is7QS76EJscJz_GB_97z3qCGRQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">GM Comedy Shorts </span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">48.0M</span> 播放</div>
+      <div class="metric"><span class="val">125.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">384.2x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.22%</span> 互动率</div>
+      <div class="metric"><span class="val">106.4K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:反转/等结尾</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(384.2x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/z0LhlGXRFik" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@gmcomedyshorts-d9o/videos/z0LhlGXRFik" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="772000" data-virality="61.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/xCCUlf1MOoI','_blank')">
+    <img src="https://i.ytimg.com/vi/xCCUlf1MOoI/maxresdefault.jpg" alt="#shorts #Spider-Man #Spider-Man: Brand New Day" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/xCCUlf1MOoI/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#26</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/xCCUlf1MOoI" target="_blank">#shorts #Spider-Man #Spider-Man: Brand New Day</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/VcQO1b-3B64GJW1csnnYdt_F9KQ4ypjnXHP8bWH2Py0j8l6zU8o44Wx_vLoB--Y8Gqx3reGQSA=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Spider-Man Story</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">47.2M</span> 播放</div>
+      <div class="metric"><span class="val">772.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">61.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.91%</span> 互动率</div>
+      <div class="metric"><span class="val">428.6K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/xCCUlf1MOoI" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@spider-manstory-520/videos/xCCUlf1MOoI" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="4940000" data-virality="9.4">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/8hkhkRsPu9U','_blank')">
+    <img src="https://i.ytimg.com/vi/8hkhkRsPu9U/maxresdefault.jpg" alt="Christmas is coming 🎄🎅" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/8hkhkRsPu9U/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#27</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/8hkhkRsPu9U" target="_blank">Christmas is coming 🎄🎅</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/cFIv_DBQfFvGYXCXutxA89Bj3-E6gh2eqTscSJhmIg5ObzFW_m7la4253cRPDQ2dHNutkJdQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Double Trouble Squad</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">46.3M</span> 播放</div>
+      <div class="metric"><span class="val">4.9M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">9.4x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.21%</span> 互动率</div>
+      <div class="metric"><span class="val">94.6K</span> 点赞</div>
+      <div class="metric"><span class="val">1天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/8hkhkRsPu9U" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@doubletrouble_squad/videos/8hkhkRsPu9U" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="CMP" data-lang="EN" data-ai-score="95" data-subs="108000" data-virality="415.0">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/Bz8Da-Rhj80','_blank')">
+    <img src="https://i.ytimg.com/vi/Bz8Da-Rhj80/maxresdefault.jpg" alt="Baby vs. Two Giant Bowls of Spicy Noodles! 🍜👶🔥 #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/Bz8Da-Rhj80/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#28</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/Bz8Da-Rhj80" target="_blank">Baby vs. Two Giant Bowls of Spicy Noodles! 🍜👶🔥 #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/DKc0YdooJ4z0TGsAcHI12KNFjQ_iv39k1e9pSXCB1Q6KtvyUmtbJyXar6E-cPAbfAxcZ4XO7fmw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">sobat ngakak</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">44.8M</span> 播放</div>
+      <div class="metric"><span class="val">108.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">415.0x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.27%</span> 互动率</div>
+      <div class="metric"><span class="val">119.7K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">对比/排行</span>
+<span class="tag tag-hook">钩子:对比对决</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:95</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(415.0x)；AI动画适配度高(95分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/Bz8Da-Rhj80" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@sobatngakak88/videos/Bz8Da-Rhj80" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="76700" data-virality="633.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/hqT4zFtJ1Zs','_blank')">
+    <img src="https://i.ytimg.com/vi/hqT4zFtJ1Zs/maxresdefault.jpg" alt="#funny #pets #animals #cute #chihuahua" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/hqT4zFtJ1Zs/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#29</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/hqT4zFtJ1Zs" target="_blank">#funny #pets #animals #cute #chihuahua</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/nwo4QvcFur9Kuk_haW_rGwcwJ6H9QCl7o1VGBdtIsfb_dp69QXOFqkE_h5vYAPKAkevafJ1-=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Bro reaction</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">48.6M</span> 播放</div>
+      <div class="metric"><span class="val">76.7K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">633.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.77%</span> 互动率</div>
+      <div class="metric"><span class="val">375.2K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝76,700, 爆款系数633.1x)；超高爆款系数(633.1x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/hqT4zFtJ1Zs" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@broract007/videos/hqT4zFtJ1Zs" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="CMP" data-lang="EN" data-ai-score="95" data-subs="108000" data-virality="412.9">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/xh7g3GLXcTY','_blank')">
+    <img src="https://i.ytimg.com/vi/xh7g3GLXcTY/maxresdefault.jpg" alt="Baby vs. Two Giant Bowls of Spicy Noodles! 🍜👶🔥 #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/xh7g3GLXcTY/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#30</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/xh7g3GLXcTY" target="_blank">Baby vs. Two Giant Bowls of Spicy Noodles! 🍜👶🔥 #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/DKc0YdooJ4z0TGsAcHI12KNFjQ_iv39k1e9pSXCB1Q6KtvyUmtbJyXar6E-cPAbfAxcZ4XO7fmw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">sobat ngakak</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">44.6M</span> 播放</div>
+      <div class="metric"><span class="val">108.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">412.9x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.29%</span> 互动率</div>
+      <div class="metric"><span class="val">130.7K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">对比/排行</span>
+<span class="tag tag-hook">钩子:对比对决</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:95</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(412.9x)；AI动画适配度高(95分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/xh7g3GLXcTY" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@sobatngakak88/videos/xh7g3GLXcTY" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="17200" data-virality="2507.6">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/VsZD3JMpc1k','_blank')">
+    <img src="https://i.ytimg.com/vi/VsZD3JMpc1k/maxresdefault.jpg" alt="POV: You're a Toddler Dad 😂 #toddlerdad #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/VsZD3JMpc1k/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#31</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/VsZD3JMpc1k" target="_blank">POV: You're a Toddler Dad 😂 #toddlerdad #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/P0IqmApIQWpb-5ahWjGbQ5BLXHhr_xnSCYcWUoLkFVs-EN55pjauDDDpvJqo-bP8fWyeDGia=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Easehug</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">43.1M</span> 播放</div>
+      <div class="metric"><span class="val">17.2K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">2507.6x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.86%</span> 互动率</div>
+      <div class="metric"><span class="val">369.1K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">钩子:第三人称搞笑</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝17,200, 爆款系数2507.6x)；超高爆款系数(2507.6x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/VsZD3JMpc1k" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@myeasehug/videos/VsZD3JMpc1k" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="33600000" data-virality="1.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/khOENgWAYcs','_blank')">
+    <img src="https://i.ytimg.com/vi/khOENgWAYcs/maxresdefault.jpg" alt="What my GF expects me to do when she calls 🫡🤣" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/khOENgWAYcs/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#32</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/khOENgWAYcs" target="_blank">What my GF expects me to do when she calls 🫡🤣</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/dl88DWCL7mV6Z0Xj5Dt1vZNlWDPIQGWFczE9vsRJQz1zJXpX9KhrSL5Nb6tKVJxow7QxN0Bu0h4=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Cadel and Mia</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">42.4M</span> 播放</div>
+      <div class="metric"><span class="val">33.6M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.27%</span> 互动率</div>
+      <div class="metric"><span class="val">114.4K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">钩子:第三人称搞笑</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">情侣(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/khOENgWAYcs" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@cadelandmia/videos/khOENgWAYcs" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="148000" data-virality="315.2">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/MY_NFFn5C2A','_blank')">
+    <img src="https://i.ytimg.com/vi/MY_NFFn5C2A/maxresdefault.jpg" alt="Dad thought he was the boss… he was wrong ❄️🚫 #parenting #snow" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/MY_NFFn5C2A/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#33</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/MY_NFFn5C2A" target="_blank">Dad thought he was the boss… he was wrong ❄️🚫 #parenting #snow</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/OVdnZdKZA-xB7Z7jR-Cbx8y-sayxD6hcLJd6GRAzqJNmsdh5aF1lSrkCLjDRt1iJFerIUz2qRw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Tenderwick</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">46.6M</span> 播放</div>
+      <div class="metric"><span class="val">148.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">315.2x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.34%</span> 互动率</div>
+      <div class="metric"><span class="val">156.8K</span> 点赞</div>
+      <div class="metric"><span class="val">1天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">钩子:叙事型</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(315.2x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/MY_NFFn5C2A" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@tenderwick/videos/MY_NFFn5C2A" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="100" data-subs="23100" data-virality="1722.4">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/aQodXerXDfc','_blank')">
+    <img src="https://i.ytimg.com/vi/aQodXerXDfc/maxresdefault.jpg" alt="It was a hot summer night.. until the power cut..#ghibli #shorts #light #90s" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/aQodXerXDfc/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#34</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/aQodXerXDfc" target="_blank">It was a hot summer night.. until the power cut..#ghibli #shorts #light #90s</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/gG-rgwLraiYolOsIUqKXL9sv-X__WW5bYXsTw7o4Rr_lSRNPeaEw_3Bga3djJ4z2_3hfTZ9C=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Beautiful Animation</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">39.8M</span> 播放</div>
+      <div class="metric"><span class="val">23.1K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1722.4x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.53%</span> 互动率</div>
+      <div class="metric"><span class="val">209.5K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">ANIM</span>
+<span class="tag tag-ai">AI适配:100</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝23,100, 爆款系数1722.4x)；超高爆款系数(1722.4x)；AI动画适配度高(100分)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/aQodXerXDfc" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@beautyanimeghib24/videos/aQodXerXDfc" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="GAM" data-lang="ZH" data-ai-score="85" data-subs="122000" data-virality="325.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/WvJj6iKvZ3Q','_blank')">
+    <img src="https://i.ytimg.com/vi/WvJj6iKvZ3Q/maxresdefault.jpg" alt="跳出强大，跳出未来#gta  #gta6  #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/WvJj6iKvZ3Q/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#35</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/WvJj6iKvZ3Q" target="_blank">跳出强大，跳出未来#gta  #gta6  #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/339jle8o6zWZPxuMlQq3S5wBctU3KCgxFFDE0iTaBVfL-oimWpqeO7qkDxTzz-wmVUEuwCQgxg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">GTA6-猎魔都市</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">39.7M</span> 播放</div>
+      <div class="metric"><span class="val">122.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">325.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.33%</span> 互动率</div>
+      <div class="metric"><span class="val">131.5K</span> 点赞</div>
+      <div class="metric"><span class="val">7天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">游戏</span>
+<span class="tag tag-lang">ZH</span>
+<span class="tag tag-ai">AI适配:85</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(325.3x)；AI动画适配度高(85分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/WvJj6iKvZ3Q" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@gta6-猎魔都市/videos/WvJj6iKvZ3Q" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="100" data-subs="56800" data-virality="805.6">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/lCMWJoSWuQU','_blank')">
+    <img src="https://i.ytimg.com/vi/lCMWJoSWuQU/maxresdefault.jpg" alt="​An Unlikely Bond of Love ❤️🥺 | Wait For End #Love #viral #yt #Friendship #Emoti" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/lCMWJoSWuQU/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#36</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/lCMWJoSWuQU" target="_blank">​An Unlikely Bond of Love ❤️🥺 | Wait For End #Love #viral #yt #Friendship #Emoti</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/Kzm4EFiePSGF_-pEsACg8zUpWp8exOKPuSUyhnlhiniN5A8QIdvimd2IEpLB0m0iTdH_BobQcm0=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Bulbul Ji 😍</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">45.8M</span> 播放</div>
+      <div class="metric"><span class="val">56.8K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">805.6x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.08%</span> 互动率</div>
+      <div class="metric"><span class="val">492.6K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">钩子:反转/等结尾</span>
+<span class="tag tag-char">家庭(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">ANIM</span>
+<span class="tag tag-ai">AI适配:100</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝56,800, 爆款系数805.6x)；超高爆款系数(805.6x)；AI动画适配度高(100分)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/lCMWJoSWuQU" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@bulbulji1/videos/lCMWJoSWuQU" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="146000" data-virality="268.0">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/4FAot_vl_1A','_blank')">
+    <img src="https://i.ytimg.com/vi/4FAot_vl_1A/maxresdefault.jpg" alt="#pets #funny #chihuahua #funnyshorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/4FAot_vl_1A/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#37</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/4FAot_vl_1A" target="_blank">#pets #funny #chihuahua #funnyshorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/sUSmSfqUgPlAeW1Dqy4YdizlBdKx5x0hvLiJZq6XYJgFKlzN8LixJqaUpF0oO6h_QWbPy3To=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">MAHMUD TALUKDAR</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">39.1M</span> 播放</div>
+      <div class="metric"><span class="val">146.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">268.0x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.7%</span> 互动率</div>
+      <div class="metric"><span class="val">271.7K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(268.0x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/4FAot_vl_1A" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@mahmudtalukdari/videos/4FAot_vl_1A" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="148000" data-virality="263.2">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/38dBe5e2eDo','_blank')">
+    <img src="https://i.ytimg.com/vi/38dBe5e2eDo/maxresdefault.jpg" alt="Choose correct! Jason Duval x Lucia x giant rock #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/38dBe5e2eDo/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#38</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/38dBe5e2eDo" target="_blank">Choose correct! Jason Duval x Lucia x giant rock #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/6vjYA5A4zqvuClQEt9tDVOwiOq04zB1DEoxey3JNKHlhGwPC-VV0alGz3GhyF_9MJr6djYq7SDI=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Creative art Zone </span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">38.9M</span> 播放</div>
+      <div class="metric"><span class="val">148.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">263.2x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.64%</span> 互动率</div>
+      <div class="metric"><span class="val">211.0K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(263.2x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/38dBe5e2eDo" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@creativeartzone-1om/videos/38dBe5e2eDo" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="75200" data-virality="517.9">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/OSGWRQCdCQY','_blank')">
+    <img src="https://i.ytimg.com/vi/OSGWRQCdCQY/maxresdefault.jpg" alt="Dad's wine collection never stood a chance 😭🍷 #golf #golfkids #indoorgolf #chris" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/OSGWRQCdCQY/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#39</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/OSGWRQCdCQY" target="_blank">Dad's wine collection never stood a chance 😭🍷 #golf #golfkids #indoorgolf #chris</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/pabXfpKm6jUAFZcFtSdi1IIxpC6uaDwKuqYlrAh5eiAjcPfLRQdMGJfJ9eUaXoyepHP19IMX3Q=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Merrilux</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">38.9M</span> 播放</div>
+      <div class="metric"><span class="val">75.2K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">517.9x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.29%</span> 互动率</div>
+      <div class="metric"><span class="val">113.5K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝75,200, 爆款系数517.9x)；超高爆款系数(517.9x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/OSGWRQCdCQY" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@merrilux/videos/OSGWRQCdCQY" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="38600" data-virality="1064.9">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/bd3PFGG2J1Y','_blank')">
+    <img src="https://i.ytimg.com/vi/bd3PFGG2J1Y/maxresdefault.jpg" alt="Tiny big-sibling cuddles that melt your heart right away 🥺💕✨ #babycute #funny #c" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/bd3PFGG2J1Y/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#40</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/bd3PFGG2J1Y" target="_blank">Tiny big-sibling cuddles that melt your heart right away 🥺💕✨ #babycute #funny #c</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_md5qYQnpwKbDcxHTdMG2zhXe1GbATSYBGmdJiMuO1N2L6lIeC8v1Efuu-zcc-_ytvViw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">hanafan Haybarger</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">41.1M</span> 播放</div>
+      <div class="metric"><span class="val">38.6K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1064.9x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.41%</span> 互动率</div>
+      <div class="metric"><span class="val">168.0K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝38,600, 爆款系数1064.9x)；超高爆款系数(1064.9x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/bd3PFGG2J1Y" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@hanafanhaybarger/videos/bd3PFGG2J1Y" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="ILL" data-lang="EN" data-ai-score="95" data-subs="140000" data-virality="272.0">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/07S02tY8Dg0','_blank')">
+    <img src="https://i.ytimg.com/vi/07S02tY8Dg0/maxresdefault.jpg" alt="90s magic trick😂😂 #comedy #explore #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/07S02tY8Dg0/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#41</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/07S02tY8Dg0" target="_blank">90s magic trick😂😂 #comedy #explore #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/vY3w-zlINMHCBCxxJViXGK-0cGQg5vskqGqzHn0RoGL12WhOiyKWAGftpq3IYnKBUUi1CFG8UQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Vishudilli01</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">38.1M</span> 播放</div>
+      <div class="metric"><span class="val">140.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">272.0x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.65%</span> 互动率</div>
+      <div class="metric"><span class="val">246.6K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">视觉错觉/特效</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">魔术师(职业人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:95</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(272.0x)；AI动画适配度高(95分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/07S02tY8Dg0" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@vishuu_dilli01/videos/07S02tY8Dg0" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="126000" data-virality="322.6">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/Lzcj5GL5kHk','_blank')">
+    <img src="https://i.ytimg.com/vi/Lzcj5GL5kHk/maxresdefault.jpg" alt="Grandma is NOT built for this 😭🥀" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/Lzcj5GL5kHk/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#42</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/Lzcj5GL5kHk" target="_blank">Grandma is NOT built for this 😭🥀</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ipEqd7y5eM9k_4H3D7A_p0rgkEoQnGvu9LW1CMmNxp5itULpEC0cgVjWQvr9ja-0ysV8bopRWg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Virox</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">40.7M</span> 播放</div>
+      <div class="metric"><span class="val">126.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">322.6x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.69%</span> 互动率</div>
+      <div class="metric"><span class="val">269.8K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(322.6x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/Lzcj5GL5kHk" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@viroxmeme/videos/Lzcj5GL5kHk" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="148000" data-virality="287.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/_MKZErwmc8g','_blank')">
+    <img src="https://i.ytimg.com/vi/_MKZErwmc8g/maxresdefault.jpg" alt="GTA 6 Jason Duval X Lucia #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/_MKZErwmc8g/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#43</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/_MKZErwmc8g" target="_blank">GTA 6 Jason Duval X Lucia #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/6vjYA5A4zqvuClQEt9tDVOwiOq04zB1DEoxey3JNKHlhGwPC-VV0alGz3GhyF_9MJr6djYq7SDI=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Creative art Zone </span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">42.5M</span> 播放</div>
+      <div class="metric"><span class="val">148.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">287.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.7%</span> 互动率</div>
+      <div class="metric"><span class="val">257.9K</span> 点赞</div>
+      <div class="metric"><span class="val">2天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(287.1x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/_MKZErwmc8g" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@creativeartzone-1om/videos/_MKZErwmc8g" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="11500000" data-virality="3.2">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/A70jyPG9yhE','_blank')">
+    <img src="https://i.ytimg.com/vi/A70jyPG9yhE/maxresdefault.jpg" alt="My son wanted to kick field-goals but his 3 year old foot wasn’t strong enough f" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/A70jyPG9yhE/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#44</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/A70jyPG9yhE" target="_blank">My son wanted to kick field-goals but his 3 year old foot wasn’t strong enough f</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/iTKoWeR1gb6EZQRlj0C3afERKPhOodX_pqp8_kw7odKNrFBsCXgQBvXt8HxmSDG6LRWzK8yNqg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">BullyJuice</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">37.1M</span> 播放</div>
+      <div class="metric"><span class="val">11.5M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">3.2x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.58%</span> 互动率</div>
+      <div class="metric"><span class="val">213.4K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">钩子:叙事型</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/A70jyPG9yhE" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@bullyjuice/videos/A70jyPG9yhE" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="153000" data-virality="241.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/V8xmbEnudZ8','_blank')">
+    <img src="https://i.ytimg.com/vi/V8xmbEnudZ8/maxresdefault.jpg" alt="My Little Brother Ate the Cucumber the Wrong Way! 🥒😳" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/V8xmbEnudZ8/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#45</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/V8xmbEnudZ8" target="_blank">My Little Brother Ate the Cucumber the Wrong Way! 🥒😳</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/0EWvEoKVLlqYrGCml7HzYbtFAWIaWIXn_ZpPsuYhEooan5C-KY5CxvCtLebsLqUFxpHpV9bf=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Just Mary</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">36.9M</span> 播放</div>
+      <div class="metric"><span class="val">153.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">241.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.33%</span> 互动率</div>
+      <div class="metric"><span class="val">122.0K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(241.1x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/V8xmbEnudZ8" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@justmary212/videos/V8xmbEnudZ8" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="33600000" data-virality="1.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/ACPdF0i-TDI','_blank')">
+    <img src="https://i.ytimg.com/vi/ACPdF0i-TDI/maxresdefault.jpg" alt="WAIT FOR IT 😳🥬" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/ACPdF0i-TDI/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#46</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/ACPdF0i-TDI" target="_blank">WAIT FOR IT 😳🥬</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/dl88DWCL7mV6Z0Xj5Dt1vZNlWDPIQGWFczE9vsRJQz1zJXpX9KhrSL5Nb6tKVJxow7QxN0Bu0h4=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Cadel and Mia</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">37.0M</span> 播放</div>
+      <div class="metric"><span class="val">33.6M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.43%</span> 互动率</div>
+      <div class="metric"><span class="val">157.2K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">钩子:反转/等结尾</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/ACPdF0i-TDI" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@cadelandmia/videos/ACPdF0i-TDI" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="287000" data-virality="128.2">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/ew9LfPGddgQ','_blank')">
+    <img src="https://i.ytimg.com/vi/ew9LfPGddgQ/maxresdefault.jpg" alt="Mortos vivos 😂 #memes #india #viral #short #comedy" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/ew9LfPGddgQ/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#47</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/ew9LfPGddgQ" target="_blank">Mortos vivos 😂 #memes #india #viral #short #comedy</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/WJaudawGaME_dSJTsrLZUBbt7jIdUKO2keWZF7Wv7S1V-pslgWAgwD4KaSN54CCD17hnpb7BoA=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Oduvida</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">36.8M</span> 播放</div>
+      <div class="metric"><span class="val">287.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">128.2x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.35%</span> 互动率</div>
+      <div class="metric"><span class="val">127.9K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(128.2x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/ew9LfPGddgQ" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@oduvida/videos/ew9LfPGddgQ" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="FUN" data-lang="HI" data-ai-score="80" data-subs="27400000" data-virality="1.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/bevyhD-Gews','_blank')">
+    <img src="https://i.ytimg.com/vi/bevyhD-Gews/maxresdefault.jpg" alt="मां अपनी शक्तियों का उपयोग करते हुए 😜🤪 Comedy Shorts #funny #comedy #viral #tren" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/bevyhD-Gews/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#48</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/bevyhD-Gews" target="_blank">मां अपनी शक्तियों का उपयोग करते हुए 😜🤪 Comedy Shorts #funny #comedy #viral #tren</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/wlZKsgL-k1rr6Z6sS-DOedq_POcYCuC10ewx2oYANVv5-Mh56XHn8ktdNEpbhptd8VXp9_UhGg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Keshav Shashi Vlogs</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">36.4M</span> 播放</div>
+      <div class="metric"><span class="val">27.4M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.58%</span> 互动率</div>
+      <div class="metric"><span class="val">571.7K</span> 点赞</div>
+      <div class="metric"><span class="val">7天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-char">家庭(生活人设)</span>
+<span class="tag tag-lang">HI</span>
+<span class="tag tag-prod">AI-GEN</span>
+<span class="tag tag-ai">AI适配:80</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(80分)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/bevyhD-Gews" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@keshavshashivlogs/videos/bevyhD-Gews" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FOD" data-lang="KO" data-ai-score="60" data-subs="270000" data-virality="132.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/DlBFkafe4-M','_blank')">
+    <img src="https://i.ytimg.com/vi/DlBFkafe4-M/maxresdefault.jpg" alt="키링 인형은 도와주려 했지만 다트 바늘에 찔릴 거 같았어요...🐻" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/DlBFkafe4-M/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#49</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/DlBFkafe4-M" target="_blank">키링 인형은 도와주려 했지만 다트 바늘에 찔릴 거 같았어요...🐻</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/YVxp9jbvNvkCW-UFGxBPEEPqiAC4rB3wqqvwxWchXBukZn_3Czbj-ObK9y-91Zgobb3whOg7Ug=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">가방고리고도리</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">35.7M</span> 播放</div>
+      <div class="metric"><span class="val">270.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">132.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.54%</span> 互动率</div>
+      <div class="metric"><span class="val">190.7K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">美食</span>
+<span class="tag tag-lang">KO</span>
+<span class="tag tag-ai">AI适配:60</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(132.1x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/DlBFkafe4-M" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@keyring_godori/videos/DlBFkafe4-M" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="101000" data-virality="407.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/fvoHUce8N5g','_blank')">
+    <img src="https://i.ytimg.com/vi/fvoHUce8N5g/maxresdefault.jpg" alt=""What Abt The Granpa" 😭🥀" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/fvoHUce8N5g/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#50</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/fvoHUce8N5g" target="_blank">"What Abt The Granpa" 😭🥀</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/AtFEHVUb3eXTRKdkfOIwDroWT8kx8e480YeyhEbJyYL1HwzIwX7ZuPdYE6k1ajbH0HxitJlTMQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">SERGEANT</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">41.1M</span> 播放</div>
+      <div class="metric"><span class="val">101.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">407.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.65%</span> 互动率</div>
+      <div class="metric"><span class="val">266.1K</span> 点赞</div>
+      <div class="metric"><span class="val">2天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">内容:震惊/夸张</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(407.1x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/fvoHUce8N5g" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@s3rg3ant/videos/fvoHUce8N5g" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="1500000" data-virality="23.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/iOqOoAiIPjM','_blank')">
+    <img src="https://i.ytimg.com/vi/iOqOoAiIPjM/maxresdefault.jpg" alt="Soda Under-Eye Patches🥤" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/iOqOoAiIPjM/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#51</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/iOqOoAiIPjM" target="_blank">Soda Under-Eye Patches🥤</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/RqabiGXrOLsjF7osH1URMT12LkixfyhTixfVyVrTLy8TunlbW9MBLy9PcQqfAv2ghOskfAGFcQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">LaskaTry</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">35.0M</span> 播放</div>
+      <div class="metric"><span class="val">1.5M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">23.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.63%</span> 互动率</div>
+      <div class="metric"><span class="val">220.1K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/iOqOoAiIPjM" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@laskatry/videos/iOqOoAiIPjM" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="1490000" data-virality="23.9">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/jeJiF14bRWo','_blank')">
+    <img src="https://i.ytimg.com/vi/jeJiF14bRWo/maxresdefault.jpg" alt="From Puppy To Kitten" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/jeJiF14bRWo/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#52</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/jeJiF14bRWo" target="_blank">From Puppy To Kitten</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/Uq4WKPk6omSFO7wmJJhwX9kQxLPgbAf4bPq5ksLnoeBhJwQAQ488choOjeTPlZnF5Rk0kmcPTg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">GunBrick</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">35.6M</span> 播放</div>
+      <div class="metric"><span class="val">1.5M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">23.9x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.58%</span> 互动率</div>
+      <div class="metric"><span class="val">204.8K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/jeJiF14bRWo" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@thegunbrick/videos/jeJiF14bRWo" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="CMP" data-lang="EN" data-ai-score="95" data-subs="108000" data-virality="321.5">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/jwdWbkVZIO0','_blank')">
+    <img src="https://i.ytimg.com/vi/jwdWbkVZIO0/maxresdefault.jpg" alt="Baby vs. Two Giant Bowls of Spicy Noodles! 🍜👶🔥 #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/jwdWbkVZIO0/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#53</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/jwdWbkVZIO0" target="_blank">Baby vs. Two Giant Bowls of Spicy Noodles! 🍜👶🔥 #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/DKc0YdooJ4z0TGsAcHI12KNFjQ_iv39k1e9pSXCB1Q6KtvyUmtbJyXar6E-cPAbfAxcZ4XO7fmw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">sobat ngakak</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">34.7M</span> 播放</div>
+      <div class="metric"><span class="val">108.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">321.5x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.27%</span> 互动率</div>
+      <div class="metric"><span class="val">94.3K</span> 点赞</div>
+      <div class="metric"><span class="val">2天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">对比/排行</span>
+<span class="tag tag-hook">钩子:对比对决</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:95</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(321.5x)；AI动画适配度高(95分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/jwdWbkVZIO0" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@sobatngakak88/videos/jwdWbkVZIO0" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="924000" data-virality="38.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/VJ2an1ZtG4s','_blank')">
+    <img src="https://i.ytimg.com/vi/VJ2an1ZtG4s/maxresdefault.jpg" alt="when the jackhammer slips" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/VJ2an1ZtG4s/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#54</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/VJ2an1ZtG4s" target="_blank">when the jackhammer slips</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/xFLVe0fwdJzAxqQWRrsmamOzxHdRoxE6bewynzE-2tQ1WokPyLbMboSqQeDeBpgXS3QTd4j8=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">N, B, CONSTRUCTION </span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">35.4M</span> 播放</div>
+      <div class="metric"><span class="val">924.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">38.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.17%</span> 互动率</div>
+      <div class="metric"><span class="val">395.1K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/VJ2an1ZtG4s" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@nbconstructon/videos/VJ2an1ZtG4s" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="DIY" data-lang="EN" data-ai-score="80" data-subs="19000" data-virality="1806.6">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/ycDbFOuth_k','_blank')">
+    <img src="https://i.ytimg.com/vi/ycDbFOuth_k/maxresdefault.jpg" alt="Survival Bushcraft Hacks: Make Stormproof Matches🔥🌴#trending" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/ycDbFOuth_k/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#55</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/ycDbFOuth_k" target="_blank">Survival Bushcraft Hacks: Make Stormproof Matches🔥🌴#trending</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/1gy0GBgbM8JW7_5ETpXTDys-Vy0TsQslHVYqs6UQeJ4DFEOuFrqMpKHk3OS0J9lhdXqGAojSvFc=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Skills Shorts 🔥</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">34.3M</span> 播放</div>
+      <div class="metric"><span class="val">19.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1806.6x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.34%</span> 互动率</div>
+      <div class="metric"><span class="val">115.0K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">手工/创意</span>
+<span class="tag tag-hook">内容:教程/方法</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:80</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝19,000, 爆款系数1806.6x)；超高爆款系数(1806.6x)；AI动画适配度高(80分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/ycDbFOuth_k" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@skillsshorts-x/videos/ycDbFOuth_k" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="GAM" data-lang="EN" data-ai-score="90" data-subs="13600" data-virality="2506.5">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/kAyIcEtDVAI','_blank')">
+    <img src="https://i.ytimg.com/vi/kAyIcEtDVAI/maxresdefault.jpg" alt="GTA 6-Hulk Vs Spiderman Challenge😱 29 #hulk #spiderman #gta" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/kAyIcEtDVAI/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#56</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/kAyIcEtDVAI" target="_blank">GTA 6-Hulk Vs Spiderman Challenge😱 29 #hulk #spiderman #gta</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ZssFKY9D9Jufa-E5rufnQ-CJWLUfzrFkdNUbLRQWEBRlsYIMh-8RLicHcCneD2ZvCG8BlAV33w=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Pixel 3D</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">34.1M</span> 播放</div>
+      <div class="metric"><span class="val">13.6K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">2506.5x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.23%</span> 互动率</div>
+      <div class="metric"><span class="val">77.2K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">游戏</span>
+<span class="tag tag-hook">钩子:对比对决</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝13,600, 爆款系数2506.5x)；超高爆款系数(2506.5x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/kAyIcEtDVAI" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@pixel3d-s4c/videos/kAyIcEtDVAI" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="43800000" data-virality="0.8">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/SQTddosKEa8','_blank')">
+    <img src="https://i.ytimg.com/vi/SQTddosKEa8/maxresdefault.jpg" alt="Construction site fail 😱" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/SQTddosKEa8/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#57</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/SQTddosKEa8" target="_blank">Construction site fail 😱</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_kik7i7hId8EjFMERTw3_j8ODyhoot8JF3iUJRs53htOJc=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Zach King</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">33.3M</span> 播放</div>
+      <div class="metric"><span class="val">43.8M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">0.8x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.51%</span> 互动率</div>
+      <div class="metric"><span class="val">168.8K</span> 点赞</div>
+      <div class="metric"><span class="val">7天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/SQTddosKEa8" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@zachking/videos/SQTddosKEa8" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FAS" data-lang="KO" data-ai-score="35" data-subs="175000" data-virality="191.8">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/DsoW_OqHsKc','_blank')">
+    <img src="https://i.ytimg.com/vi/DsoW_OqHsKc/maxresdefault.jpg" alt="Shy hand over her mouth after big hops—why so bashful? 🌸 | 신나게 뛰다 갑자기 입 가리고 수줍은 " loading="lazy" onerror="this.src='https://i.ytimg.com/vi/DsoW_OqHsKc/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#58</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/DsoW_OqHsKc" target="_blank">Shy hand over her mouth after big hops—why so bashful? 🌸 | 신나게 뛰다 갑자기 입 가리고 수줍은 </a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/S_IBf4Th1j4medB1n8uUSLhN6DeZZqA_U7glVif499NfJlnrr6y6UVyGJi0qk6YmKaM3d39hF6Q=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">인생후반 서재</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">33.6M</span> 播放</div>
+      <div class="metric"><span class="val">175.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">191.8x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.52%</span> 互动率</div>
+      <div class="metric"><span class="val">174.3K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">时尚/美妆</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">KO</span>
+<span class="tag tag-ai">AI适配:35</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(191.8x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/DsoW_OqHsKc" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@인생후반서재/videos/DsoW_OqHsKc" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="32200" data-virality="1028.0">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/Rsrwbtr1iD8','_blank')">
+    <img src="https://i.ytimg.com/vi/Rsrwbtr1iD8/maxresdefault.jpg" alt="Oh my gosh! My sofa turned into a huge dead wood sofa! And then...!!😱 #funny #fa" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/Rsrwbtr1iD8/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#59</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/Rsrwbtr1iD8" target="_blank">Oh my gosh! My sofa turned into a huge dead wood sofa! And then...!!😱 #funny #fa</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_m-wvAwKyNneCMdoErnw329VPrjfATdBmyawkiFTmB0Tmcb0mbPWFH98RzurWL1m0u29A=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Magic Sofa</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">33.1M</span> 播放</div>
+      <div class="metric"><span class="val">32.2K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1028.0x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.33%</span> 互动率</div>
+      <div class="metric"><span class="val">110.5K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">魔术师(职业人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝32,200, 爆款系数1028.0x)；超高爆款系数(1028.0x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/Rsrwbtr1iD8" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@magicsofa-8866/videos/Rsrwbtr1iD8" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="103000" data-virality="344.5">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/ALo0jVYoBcQ','_blank')">
+    <img src="https://i.ytimg.com/vi/ALo0jVYoBcQ/maxresdefault.jpg" alt="FUNNY CHRISTMAS GIFT IDEAS 2026 🎁😂" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/ALo0jVYoBcQ/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#60</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/ALo0jVYoBcQ" target="_blank">FUNNY CHRISTMAS GIFT IDEAS 2026 🎁😂</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/KjEOgjOdrsblGiy_W4M2i8WiPb7JXXbm9sQhnGo2WS808PJvW-swglx_zGpjcqjI--jRldaM=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">ClipMan</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">35.5M</span> 播放</div>
+      <div class="metric"><span class="val">103.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">344.5x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.1%</span> 互动率</div>
+      <div class="metric"><span class="val">387.9K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">EDIT</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(344.5x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/ALo0jVYoBcQ" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@clipmanx008/videos/ALo0jVYoBcQ" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="68000" data-virality="506.2">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/fkLmUBPFnA4','_blank')">
+    <img src="https://i.ytimg.com/vi/fkLmUBPFnA4/maxresdefault.jpg" alt="Cute dog #dog #shorts #shortvideo #short" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/fkLmUBPFnA4/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#61</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/fkLmUBPFnA4" target="_blank">Cute dog #dog #shorts #shortvideo #short</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/bhdC-7OOBAiOsApzYoSQr37Z-4U-6dqnoyZllD0pdXhjmvzjIJwCfvqtrbnDzbonLaar-qBH=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Huy Duong Quang</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">34.4M</span> 播放</div>
+      <div class="metric"><span class="val">68.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">506.2x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.41%</span> 互动率</div>
+      <div class="metric"><span class="val">140.0K</span> 点赞</div>
+      <div class="metric"><span class="val">1天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">狗狗人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝68,000, 爆款系数506.2x)；超高爆款系数(506.2x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/fkLmUBPFnA4" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@huyduongquang5438/videos/fkLmUBPFnA4" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="CMP" data-lang="EN" data-ai-score="95" data-subs="2590000" data-virality="12.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/34Fh7_fOTpM','_blank')">
+    <img src="https://i.ytimg.com/vi/34Fh7_fOTpM/maxresdefault.jpg" alt="Ranking Best Of Uncanny Strength Moments" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/34Fh7_fOTpM/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#62</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/34Fh7_fOTpM" target="_blank">Ranking Best Of Uncanny Strength Moments</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ltGP4oC-B1QkqVhPucDxqhUaoez2r9EjL1LuNmNqm4ke_k65_6xhqAQkPLDiZK9lhSOBiEDfTA=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">MrPurifiedWater</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">32.8M</span> 播放</div>
+      <div class="metric"><span class="val">2.6M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">12.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.2%</span> 互动率</div>
+      <div class="metric"><span class="val">385.3K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">对比/排行</span>
+<span class="tag tag-hook">钩子:震惊/夸张</span>
+<span class="tag tag-char">家庭(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:95</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(95分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/34Fh7_fOTpM" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@mrpurifiedwater/videos/34Fh7_fOTpM" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="66100" data-virality="492.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/cFOiTEddUqM','_blank')">
+    <img src="https://i.ytimg.com/vi/cFOiTEddUqM/maxresdefault.jpg" alt="Samsung Galaxy S27 Ultra Cobalt Violet📱🔥#noads #tiktok #usa" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/cFOiTEddUqM/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#63</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/cFOiTEddUqM" target="_blank">Samsung Galaxy S27 Ultra Cobalt Violet📱🔥#noads #tiktok #usa</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/f3jhmBgR32792F05DaAcuchu1xzGukPkh5X_vYvyTVs5cPM8hF7I5MTn9LGk6c8p-peigzcB=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">ShortsNova Purple</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">32.6M</span> 播放</div>
+      <div class="metric"><span class="val">66.1K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">492.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.19%</span> 互动率</div>
+      <div class="metric"><span class="val">62.7K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝66,100, 爆款系数492.7x)；超高爆款系数(492.7x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/cFOiTEddUqM" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@shortsnovapurple/videos/cFOiTEddUqM" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="WIF" data-lang="EN" data-ai-score="100" data-subs="316000" data-virality="99.9">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/YQSRRqK-Uco','_blank')">
+    <img src="https://i.ytimg.com/vi/YQSRRqK-Uco/maxresdefault.jpg" alt="IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! 🤯🤖" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/YQSRRqK-Uco/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#64</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/YQSRRqK-Uco" target="_blank">IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! 🤯🤖</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/pZw6LYvVao0fr1omuku4Ph7Wbyc9s34vPMHDiVCwqgizWwDKrm1B5oWOC98pl0p_oAtYPJccgfM=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Speedyshorts</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">31.6M</span> 播放</div>
+      <div class="metric"><span class="val">316.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">99.9x</span> 爆款系数</div>
+      <div class="metric"><span class="val">2.12%</span> 互动率</div>
+      <div class="metric"><span class="val">662.7K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">脑洞/假设</span>
+<span class="tag tag-hook">钩子:震惊/夸张</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:100</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(100分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/YQSRRqK-Uco" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@speedyshorts-siuu/videos/YQSRRqK-Uco" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="213000" data-virality="148.0">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/sMVEy_dVBO8','_blank')">
+    <img src="https://i.ytimg.com/vi/sMVEy_dVBO8/maxresdefault.jpg" alt="Funny Baby Moments with Mom & Dad 😂❤️ | Family Comedy #Shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/sMVEy_dVBO8/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#65</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/sMVEy_dVBO8" target="_blank">Funny Baby Moments with Mom & Dad 😂❤️ | Family Comedy #Shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/QnJklyGoVnYfNWodCdaL4A3ewAa2OsMZaRi4sfeM3R6NRJWqy5MItIKVyegvpZvm8dtjQwAc=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Avengers 99</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">31.5M</span> 播放</div>
+      <div class="metric"><span class="val">213.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">148.0x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.42%</span> 互动率</div>
+      <div class="metric"><span class="val">132.9K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(148.0x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/sMVEy_dVBO8" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@avengers99-u9l/videos/sMVEy_dVBO8" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="50800" data-virality="617.5">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/0pvm9iPnfnE','_blank')">
+    <img src="https://i.ytimg.com/vi/0pvm9iPnfnE/maxresdefault.jpg" alt="#hulk #granny #amandatheadventurer" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/0pvm9iPnfnE/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#66</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/0pvm9iPnfnE" target="_blank">#hulk #granny #amandatheadventurer</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/OedCyIFwH-YjceH0hkmDog8L0Xd2Mg5tqILiQQd1M9rqNYfp_LEoCO8ZLkWPMdehMOLsBmVzKw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">BrainGlitch TV</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">31.4M</span> 播放</div>
+      <div class="metric"><span class="val">50.8K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">617.5x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.45%</span> 互动率</div>
+      <div class="metric"><span class="val">141.6K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝50,800, 爆款系数617.5x)；超高爆款系数(617.5x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/0pvm9iPnfnE" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@cuongphamytavc-v4x/videos/0pvm9iPnfnE" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="CMP" data-lang="EN" data-ai-score="95" data-subs="69200" data-virality="464.0">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/HI4YdJ9KxNQ','_blank')">
+    <img src="https://i.ytimg.com/vi/HI4YdJ9KxNQ/maxresdefault.jpg" alt="Hershey's vs Feastables: What's The REAL Difference? 🍫" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/HI4YdJ9KxNQ/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#67</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/HI4YdJ9KxNQ" target="_blank">Hershey's vs Feastables: What's The REAL Difference? 🍫</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/X_0lpTbGxW0hhXGteaKM0Gor2d3lUusXry2wcJdMH1dB1JmT40NQ2T2psRQBJBNwYwXbhzRpjmc=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Zenvi_One</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">32.1M</span> 播放</div>
+      <div class="metric"><span class="val">69.2K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">464.0x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.59%</span> 互动率</div>
+      <div class="metric"><span class="val">189.1K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">对比/排行</span>
+<span class="tag tag-hook">钩子:对比对决</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:95</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝69,200, 爆款系数464.0x)；超高爆款系数(464.0x)；AI动画适配度高(95分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/HI4YdJ9KxNQ" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@zenvione/videos/HI4YdJ9KxNQ" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="DIY" data-lang="EN" data-ai-score="90" data-subs="62400" data-virality="507.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/l1pdLZq6964','_blank')">
+    <img src="https://i.ytimg.com/vi/l1pdLZq6964/maxresdefault.jpg" alt="Which Steve & Alex Can Fit Inside? 😱 #lego  #minecraft  #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/l1pdLZq6964/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#68</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/l1pdLZq6964" target="_blank">Which Steve & Alex Can Fit Inside? 😱 #lego  #minecraft  #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/eTCG4kOnzxghPcxW18WrLQqO1LXSJKbZFiaofDNYzz5xSrUHcYHl7BYGrkLuBpjXh8LQsKpYU3Y=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">ZipBrix</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">31.7M</span> 播放</div>
+      <div class="metric"><span class="val">62.4K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">507.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.5%</span> 互动率</div>
+      <div class="metric"><span class="val">157.8K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">手工/创意</span>
+<span class="tag tag-hook">内容:教程/方法</span>
+<span class="tag tag-char">Minecraft角色(游戏/动漫IP)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝62,400, 爆款系数507.3x)；超高爆款系数(507.3x)；AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/l1pdLZq6964" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@zipbrix/videos/l1pdLZq6964" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="STR" data-lang="EN" data-ai-score="90" data-subs="631000" data-virality="49.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/h9rozfaFE5Y','_blank')">
+    <img src="https://i.ytimg.com/vi/h9rozfaFE5Y/maxresdefault.jpg" alt="That is good parenting 👏 #kids" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/h9rozfaFE5Y/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#69</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/h9rozfaFE5Y" target="_blank">That is good parenting 👏 #kids</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/fGOF1D3p5Tszdzt9KHWbM3-9wzW8hmBjkbsRj00WNQYG0Wn-alArD6w3jx6uw-c5hOnbiXTPoQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">LIFE CODED</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">31.1M</span> 播放</div>
+      <div class="metric"><span class="val">631.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">49.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.16%</span> 互动率</div>
+      <div class="metric"><span class="val">351.6K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:90</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(90分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/h9rozfaFE5Y" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@lifecooded/videos/h9rozfaFE5Y" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="4940000" data-virality="6.4">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/tjdtOu4aKpM','_blank')">
+    <img src="https://i.ytimg.com/vi/tjdtOu4aKpM/maxresdefault.jpg" alt="Christmas is coming 🎄🎅" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/tjdtOu4aKpM/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#70</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/tjdtOu4aKpM" target="_blank">Christmas is coming 🎄🎅</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/cFIv_DBQfFvGYXCXutxA89Bj3-E6gh2eqTscSJhmIg5ObzFW_m7la4253cRPDQ2dHNutkJdQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Double Trouble Squad</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">31.4M</span> 播放</div>
+      <div class="metric"><span class="val">4.9M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">6.4x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.2%</span> 互动率</div>
+      <div class="metric"><span class="val">61.6K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/tjdtOu4aKpM" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@doubletrouble_squad/videos/tjdtOu4aKpM" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="FUN" data-lang="HI" data-ai-score="80" data-subs="27400000" data-virality="1.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/Drk-YOfW3r4','_blank')">
+    <img src="https://i.ytimg.com/vi/Drk-YOfW3r4/maxresdefault.jpg" alt="पड़ोस की लड़ाई देखने का मजा 😜🤪 Comedy Shorts #comedy #funny #trending #shorts #y" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/Drk-YOfW3r4/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#71</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/Drk-YOfW3r4" target="_blank">पड़ोस की लड़ाई देखने का मजा 😜🤪 Comedy Shorts #comedy #funny #trending #shorts #y</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/wlZKsgL-k1rr6Z6sS-DOedq_POcYCuC10ewx2oYANVv5-Mh56XHn8ktdNEpbhptd8VXp9_UhGg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Keshav Shashi Vlogs</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">31.2M</span> 播放</div>
+      <div class="metric"><span class="val">27.4M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.16%</span> 互动率</div>
+      <div class="metric"><span class="val">359.4K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-char">家庭(生活人设)</span>
+<span class="tag tag-lang">HI</span>
+<span class="tag tag-prod">AI-GEN</span>
+<span class="tag tag-ai">AI适配:80</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(80分)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/Drk-YOfW3r4" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@keshavshashivlogs/videos/Drk-YOfW3r4" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="25000" data-virality="1211.8">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/wque0ffBaaw','_blank')">
+    <img src="https://i.ytimg.com/vi/wque0ffBaaw/maxresdefault.jpg" alt="Samsung S27 Ultra Camera Result🧀🔥#noads #tiktok #usa" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/wque0ffBaaw/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#72</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/wque0ffBaaw" target="_blank">Samsung S27 Ultra Camera Result🧀🔥#noads #tiktok #usa</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/be-jauGu5PF0Ps9xqr_-C3XlP-EWTb2psMYb-ABxQ5-2F4gRPkKp1WkXsdqhA95vbYYki5OB=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Zopu</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">30.3M</span> 播放</div>
+      <div class="metric"><span class="val">25.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1211.8x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.35%</span> 互动率</div>
+      <div class="metric"><span class="val">105.0K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝25,000, 爆款系数1211.8x)；超高爆款系数(1211.8x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/wque0ffBaaw" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@heyzopu/videos/wque0ffBaaw" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="EN" data-ai-score="100" data-subs="14300" data-virality="2059.9">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/KJs6DWBl2IQ','_blank')">
+    <img src="https://i.ytimg.com/vi/KJs6DWBl2IQ/maxresdefault.jpg" alt="Responsibility is equal❤️‍🔥 #shorts#relatable#viral#responsibility#family#love#m" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/KJs6DWBl2IQ/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#73</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/KJs6DWBl2IQ" target="_blank">Responsibility is equal❤️‍🔥 #shorts#relatable#viral#responsibility#family#love#m</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/wgYBEAnzflgMyrUXQPx9ZkbVYHz6J-B2eRA6-j5y-kf7nFzu17F5t51mhhE9UhhrCAcbkdXCWw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Miss zuniverse studio</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">29.5M</span> 播放</div>
+      <div class="metric"><span class="val">14.3K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">2059.9x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.3%</span> 互动率</div>
+      <div class="metric"><span class="val">383.7K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">家庭(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">ANIM</span>
+<span class="tag tag-ai">AI适配:100</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝14,300, 爆款系数2059.9x)；超高爆款系数(2059.9x)；AI动画适配度高(100分)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/KJs6DWBl2IQ" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@misszuniverse.369/videos/KJs6DWBl2IQ" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FOD" data-lang="EN" data-ai-score="65" data-subs="582000" data-virality="50.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/dQuyMkz9cEI','_blank')">
+    <img src="https://i.ytimg.com/vi/dQuyMkz9cEI/maxresdefault.jpg" alt="Nobody Wanted My Christmas Sweaters… 😭💔🎄🧶🥺" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/dQuyMkz9cEI/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#74</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/dQuyMkz9cEI" target="_blank">Nobody Wanted My Christmas Sweaters… 😭💔🎄🧶🥺</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/G0aEoeTv2fwARU54ELR1VoyMgGwZ_IqC63rtJsJ4xoj7cVGEUPYA0zTYa_IA6ATEyC45PKLyaQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">nora.sewssd</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">29.2M</span> 播放</div>
+      <div class="metric"><span class="val">582.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">50.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.02%</span> 互动率</div>
+      <div class="metric"><span class="val">293.2K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">美食</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:65</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/dQuyMkz9cEI" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@nora.sewssd/videos/dQuyMkz9cEI" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="EMO" data-lang="EN" data-ai-score="85" data-subs="3350000" data-virality="9.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/h3xzL-goAaQ','_blank')">
+    <img src="https://i.ytimg.com/vi/h3xzL-goAaQ/maxresdefault.jpg" alt="When your kids try to be helpful, but they make things worse 😭😭 (Inspired by: @D" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/h3xzL-goAaQ/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#75</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/h3xzL-goAaQ" target="_blank">When your kids try to be helpful, but they make things worse 😭😭 (Inspired by: @D</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/O1ab8AiUwg0SmS3idbMPW-v_a4u3S33z4AlDYziSYiOE68U1Tgz1W_c4N-pHKMnenLXK0uZN_-w=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Samuel Grubbs</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">31.3M</span> 播放</div>
+      <div class="metric"><span class="val">3.4M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">9.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.32%</span> 互动率</div>
+      <div class="metric"><span class="val">100.4K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">情感/治愈</span>
+<span class="tag tag-hook">钩子:第三人称搞笑</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:85</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(85分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/h3xzL-goAaQ" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@samuelgrubbs/videos/h3xzL-goAaQ" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="195000" data-virality="149.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/bnALj_mIRug','_blank')">
+    <img src="https://i.ytimg.com/vi/bnALj_mIRug/maxresdefault.jpg" alt="Leo Said He Ate ALL the Cakes… Oops! 😂🐰" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/bnALj_mIRug/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#76</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/bnALj_mIRug" target="_blank">Leo Said He Ate ALL the Cakes… Oops! 😂🐰</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/8K9xh5QcipjmrFQWN763C5cE7zlKUN1dxmvPbFP3MrEPa2DkXORld5fGuRc09CgMjxVzN190=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">tong</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">29.1M</span> 播放</div>
+      <div class="metric"><span class="val">195.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">149.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.53%</span> 互动率</div>
+      <div class="metric"><span class="val">152.9K</span> 点赞</div>
+      <div class="metric"><span class="val">7天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(149.3x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/bnALj_mIRug" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@leoandmiacomedy/videos/bnALj_mIRug" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="FUN" data-lang="HI" data-ai-score="80" data-subs="27400000" data-virality="1.0">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/yZK79BqXb9c','_blank')">
+    <img src="https://i.ytimg.com/vi/yZK79BqXb9c/maxresdefault.jpg" alt="सब को सर्दी लग रही है 😜🤪 Comedy Shorts #viral #trending #comedy #funny #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/yZK79BqXb9c/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#77</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/yZK79BqXb9c" target="_blank">सब को सर्दी लग रही है 😜🤪 Comedy Shorts #viral #trending #comedy #funny #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/wlZKsgL-k1rr6Z6sS-DOedq_POcYCuC10ewx2oYANVv5-Mh56XHn8ktdNEpbhptd8VXp9_UhGg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Keshav Shashi Vlogs</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">28.7M</span> 播放</div>
+      <div class="metric"><span class="val">27.4M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1.0x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.27%</span> 互动率</div>
+      <div class="metric"><span class="val">361.5K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-char">家庭(生活人设)</span>
+<span class="tag tag-lang">HI</span>
+<span class="tag tag-prod">AI-GEN</span>
+<span class="tag tag-ai">AI适配:80</span>
+</div>
+    <div class="reasons">💡 AI动画适配度高(80分)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/yZK79BqXb9c" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@keshavshashivlogs/videos/yZK79BqXb9c" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="17000" data-virality="1671.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/gFvYhjeLSnc','_blank')">
+    <img src="https://i.ytimg.com/vi/gFvYhjeLSnc/maxresdefault.jpg" alt="They set HER up" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/gFvYhjeLSnc/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#78</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/gFvYhjeLSnc" target="_blank">They set HER up</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/zVgS3zyozyIOF1sOyOpBsjoJaSPjo5vH6wilAb9FgjpCbgZHbiAqKuZc28L5aJOW4lW1_Lv6=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">fahhh</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">28.4M</span> 播放</div>
+      <div class="metric"><span class="val">17.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1671.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.0%</span> 互动率</div>
+      <div class="metric"><span class="val">275.0K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝17,000, 爆款系数1671.7x)；超高爆款系数(1671.7x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/gFvYhjeLSnc" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@fahhhenjoyer/videos/gFvYhjeLSnc" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="OTH" data-lang="EN" data-ai-score="55" data-subs="30000000" data-virality="0.9">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/9AXOjHwur_w','_blank')">
+    <img src="https://i.ytimg.com/vi/9AXOjHwur_w/maxresdefault.jpg" alt="The Chipotle Bowl Ordering Hack 😏" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/9AXOjHwur_w/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#79</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/9AXOjHwur_w" target="_blank">The Chipotle Bowl Ordering Hack 😏</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/BmuAho1g50N6CbZc-OP3ievIbXopecRp5xxYwUWEEPNpVaa0afIZn8UoQCYxQQpEDQ5LabHDgg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Zack D. Films</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">28.1M</span> 播放</div>
+      <div class="metric"><span class="val">30.0M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">0.9x</span> 爆款系数</div>
+      <div class="metric"><span class="val">3.08%</span> 互动率</div>
+      <div class="metric"><span class="val">861.1K</span> 点赞</div>
+      <div class="metric"><span class="val">1天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">其他</span>
+<span class="tag tag-hook">钩子:教程/方法</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:55</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/9AXOjHwur_w" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@zackdfilms/videos/9AXOjHwur_w" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="44400" data-virality="644.8">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/TLjQcZTVquo','_blank')">
+    <img src="https://i.ytimg.com/vi/TLjQcZTVquo/maxresdefault.jpg" alt="Cooking class sang along 🍳😂 if your pup always wants to come along #golden #dogm" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/TLjQcZTVquo/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#80</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/TLjQcZTVquo" target="_blank">Cooking class sang along 🍳😂 if your pup always wants to come along #golden #dogm</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_kPnWgPdaEneGRS_lHThnRi4WowEiydFJHvz_TIJ-uZt0uKxLt_qjIlJRs-UBamd5r2HA=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Peekahood</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">28.6M</span> 播放</div>
+      <div class="metric"><span class="val">44.4K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">644.8x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.67%</span> 互动率</div>
+      <div class="metric"><span class="val">191.3K</span> 点赞</div>
+      <div class="metric"><span class="val">1天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝44,400, 爆款系数644.8x)；超高爆款系数(644.8x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/TLjQcZTVquo" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@peekahoodtvusa/videos/TLjQcZTVquo" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="46300" data-virality="603.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/N9Uyp5GZVzM','_blank')">
+    <img src="https://i.ytimg.com/vi/N9Uyp5GZVzM/maxresdefault.jpg" alt="This cat is really alive! 🥰 #funny #cats #catvideos #tiktok  #social #usafunny #" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/N9Uyp5GZVzM/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#81</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/N9Uyp5GZVzM" target="_blank">This cat is really alive! 🥰 #funny #cats #catvideos #tiktok  #social #usafunny #</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/VU4nqqf1se4QDYA69jXhSidzbgBspqZ6hLbIiqerdHyZY_x07koVxC4VsuJTstWb_hz_ex-EFHE=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Luvi Relax</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">27.9M</span> 播放</div>
+      <div class="metric"><span class="val">46.3K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">603.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.37%</span> 互动率</div>
+      <div class="metric"><span class="val">102.3K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝46,300, 爆款系数603.3x)；超高爆款系数(603.3x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/N9Uyp5GZVzM" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@valulife92/videos/N9Uyp5GZVzM" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="204000" data-virality="146.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/qhn8VIRXnvg','_blank')">
+    <img src="https://i.ytimg.com/vi/qhn8VIRXnvg/maxresdefault.jpg" alt="Lawsuit from the grave💀" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/qhn8VIRXnvg/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#82</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/qhn8VIRXnvg" target="_blank">Lawsuit from the grave💀</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/NvRYkMgvp4wKb0dgwlPJjsU8FZEioBkRLvsrIUtn5Fj0gXutQWP8qFcIfZgCLX3bFVL__HI0ig=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Mrshege</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">29.8M</span> 播放</div>
+      <div class="metric"><span class="val">204.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">146.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.56%</span> 互动率</div>
+      <div class="metric"><span class="val">463.2K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">内容:第三人称搞笑</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(146.1x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/qhn8VIRXnvg" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@mrshege/videos/qhn8VIRXnvg" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="STR" data-lang="AR" data-ai-score="85" data-subs="22100" data-virality="1449.7">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/2y_GvGv9VUg','_blank')">
+    <img src="https://i.ytimg.com/vi/2y_GvGv9VUg/maxresdefault.jpg" alt="🎉🌙تكبيرات عيد الفطر المبارك 2026 (كاملة) الدنيابصوت منة الله رمضان 🕋islamicstatu" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/2y_GvGv9VUg/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#83</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/2y_GvGv9VUg" target="_blank">🎉🌙تكبيرات عيد الفطر المبارك 2026 (كاملة) الدنيابصوت منة الله رمضان 🕋islamicstatu</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_njMp9P5pDrqRaj4oHRodXslSma01EB2tIA4mBbGR7rDJoi92M1smujcI3N84wSKYdkGA=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Ahad Ali Shorts 100k</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">32.0M</span> 播放</div>
+      <div class="metric"><span class="val">22.1K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1449.7x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.38%</span> 互动率</div>
+      <div class="metric"><span class="val">121.7K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">故事/剧情</span>
+<span class="tag tag-hook">内容:震惊/夸张</span>
+<span class="tag tag-lang">AR</span>
+<span class="tag tag-ai">AI适配:85</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝22,100, 爆款系数1449.7x)；超高爆款系数(1449.7x)；AI动画适配度高(85分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/2y_GvGv9VUg" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@ahadalishorts100k/videos/2y_GvGv9VUg" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="638000" data-virality="47.5">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/JYYKuejn-Oc','_blank')">
+    <img src="https://i.ytimg.com/vi/JYYKuejn-Oc/maxresdefault.jpg" alt="bro thought it was funny 😭🙏" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/JYYKuejn-Oc/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#84</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/JYYKuejn-Oc" target="_blank">bro thought it was funny 😭🙏</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/62ju4BfJHmWyHlptuUagkb2ZxQlrNTYMc4wC1--heOSA2_1zwTqXSB52iyXwxc4z4TA5HZEimg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Wzlfs</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">30.3M</span> 播放</div>
+      <div class="metric"><span class="val">638.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">47.5x</span> 爆款系数</div>
+      <div class="metric"><span class="val">2.66%</span> 互动率</div>
+      <div class="metric"><span class="val">802.1K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:第三人称搞笑</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/JYYKuejn-Oc" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@wzlfskeys/videos/JYYKuejn-Oc" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="125000" data-virality="219.5">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/BVeZGoxtI-M','_blank')">
+    <img src="https://i.ytimg.com/vi/BVeZGoxtI-M/maxresdefault.jpg" alt="happiest short you'll see today 🥀" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/BVeZGoxtI-M/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#85</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/BVeZGoxtI-M" target="_blank">happiest short you'll see today 🥀</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/Fx2g9ctKPfEV_BUAJ9wug4ojxX4jMMK82a4fF1k9GjtK7iGasblyG099OfRBeUneoU4fna6P=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">BrainDeadNation</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">27.4M</span> 播放</div>
+      <div class="metric"><span class="val">125.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">219.5x</span> 爆款系数</div>
+      <div class="metric"><span class="val">2.34%</span> 互动率</div>
+      <div class="metric"><span class="val">633.3K</span> 点赞</div>
+      <div class="metric"><span class="val">7天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(219.5x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/BVeZGoxtI-M" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@braindeadnationtv/videos/BVeZGoxtI-M" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="148000" data-virality="203.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/XU3dD4hy_DY','_blank')">
+    <img src="https://i.ytimg.com/vi/XU3dD4hy_DY/maxresdefault.jpg" alt="When you try to dress yourself in winter ❄️😩 #fail" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/XU3dD4hy_DY/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#86</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/XU3dD4hy_DY" target="_blank">When you try to dress yourself in winter ❄️😩 #fail</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/OVdnZdKZA-xB7Z7jR-Cbx8y-sayxD6hcLJd6GRAzqJNmsdh5aF1lSrkCLjDRt1iJFerIUz2qRw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Tenderwick</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">30.1M</span> 播放</div>
+      <div class="metric"><span class="val">148.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">203.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.32%</span> 互动率</div>
+      <div class="metric"><span class="val">95.6K</span> 点赞</div>
+      <div class="metric"><span class="val">2天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:第三人称搞笑</span>
+<span class="tag tag-char">宝宝/亲子(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(203.1x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/XU3dD4hy_DY" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@tenderwick/videos/XU3dD4hy_DY" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="EDU" data-lang="EN" data-ai-score="100" data-subs="33700" data-virality="802.3">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/lIt56he2nGo','_blank')">
+    <img src="https://i.ytimg.com/vi/lIt56he2nGo/maxresdefault.jpg" alt="Never Chase a Ball Into the Street! ⚽🚗 Learn Road Safety Rules for Kids" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/lIt56he2nGo/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#87</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/lIt56he2nGo" target="_blank">Never Chase a Ball Into the Street! ⚽🚗 Learn Road Safety Rules for Kids</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/SeSOPhI4jzW-L_fTXTxFJ2gwa3fYbJHr3-qHEspNYdtl67v8b56VutfKXGn36qBjSrsvA9LQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Thee Silly Family - Kids </span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">27.0M</span> 播放</div>
+      <div class="metric"><span class="val">33.7K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">802.3x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.63%</span> 互动率</div>
+      <div class="metric"><span class="val">169.2K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">科普/知识</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">ANIM</span>
+<span class="tag tag-ai">AI适配:100</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝33,700, 爆款系数802.3x)；超高爆款系数(802.3x)；AI动画适配度高(100分)；已是AI/动画内容，直接参考</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/lIt56he2nGo" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@theesillyfamily/videos/lIt56he2nGo" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="24500" data-virality="1340.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/WCrU9behVO0','_blank')">
+    <img src="https://i.ytimg.com/vi/WCrU9behVO0/maxresdefault.jpg" alt="🥲#shorts #trending #viralshorts #doggielife #funny #sid #cutdog #chihuahua #pets" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/WCrU9behVO0/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#88</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/WCrU9behVO0" target="_blank">🥲#shorts #trending #viralshorts #doggielife #funny #sid #cutdog #chihuahua #pets</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/QMij81upRC9XQcFjIO-OYJhomsb51SsX7Yxvi4AxkXb8rikYcGpf35CsDYGx30l8gNWiz5Ijqw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Desi AI </span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">32.8M</span> 播放</div>
+      <div class="metric"><span class="val">24.5K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">1340.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.52%</span> 互动率</div>
+      <div class="metric"><span class="val">169.0K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-char">狗狗人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝24,500, 爆款系数1340.1x)；超高爆款系数(1340.1x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/WCrU9behVO0" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@desiai-r7/videos/WCrU9behVO0" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="186000" data-virality="143.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/suRQx3QM7t8','_blank')">
+    <img src="https://i.ytimg.com/vi/suRQx3QM7t8/maxresdefault.jpg" alt="Who claims the CHAMPIONS LEAGUE trophy? ⚽ Zoky decides" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/suRQx3QM7t8/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#89</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/suRQx3QM7t8" target="_blank">Who claims the CHAMPIONS LEAGUE trophy? ⚽ Zoky decides</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/m8wLPiQw-Fao38UWUH6PJJpoc28D3IdtCDvdAzUEHbpCFIWvQKh4fHghjFxXsvAhomwCJ1WL=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Zoky</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">26.6M</span> 播放</div>
+      <div class="metric"><span class="val">186.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">143.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">1.13%</span> 互动率</div>
+      <div class="metric"><span class="val">300.4K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-hook">内容:对比对决</span>
+<span class="tag tag-char">狗狗人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    <div class="reasons">💡 超高爆款系数(143.1x)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/suRQx3QM7t8" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@zoky_ok/videos/suRQx3QM7t8" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="363000" data-virality="76.5">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/It3lJzk15Cs','_blank')">
+    <img src="https://i.ytimg.com/vi/It3lJzk15Cs/maxresdefault.jpg" alt="Gungun Falls for a Fake Bite #panda  #fushuang #desiighnerpanda #cute#pingping #" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/It3lJzk15Cs/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#90</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/It3lJzk15Cs" target="_blank">Gungun Falls for a Fake Bite #panda  #fushuang #desiighnerpanda #cute#pingping #</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ChHMkjCwESDBmE6FgH1kUeac4BcrO2rzGak-6lTaq6MQM8rEyCxVFNHVDdVPI_JB-_oyWOpMbw=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">gungunthepanda</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">27.8M</span> 播放</div>
+      <div class="metric"><span class="val">363.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">76.5x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.74%</span> 互动率</div>
+      <div class="metric"><span class="val">204.3K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/It3lJzk15Cs" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@gungunthepanda/videos/It3lJzk15Cs" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="ANI" data-lang="EN" data-ai-score="75" data-subs="319000" data-virality="81.6">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/NPlZtkKxJXI','_blank')">
+    <img src="https://i.ytimg.com/vi/NPlZtkKxJXI/maxresdefault.jpg" alt="Dentist Check-Up Time! 🦷 Why We Need to Clean Our Teeth! ✨" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/NPlZtkKxJXI/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#91</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/NPlZtkKxJXI" target="_blank">Dentist Check-Up Time! 🦷 Why We Need to Clean Our Teeth! ✨</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/WADPpCGL9HSY152SEZOFuP6rCI1oaceVz6bBo8eFs1ph0w4qyRXdBcQzkiOVxiF4SOPi0offSGE=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Zippi Mini Makers Club</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">26.0M</span> 播放</div>
+      <div class="metric"><span class="val">319.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">81.6x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.61%</span> 互动率</div>
+      <div class="metric"><span class="val">158.7K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">动物/宠物</span>
+<span class="tag tag-char">猫咪人设(动物)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:75</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/NPlZtkKxJXI" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@zippiminimakersclub/videos/NPlZtkKxJXI" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="2940000" data-virality="8.8">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/Fd8-0EoRCro','_blank')">
+    <img src="https://i.ytimg.com/vi/Fd8-0EoRCro/maxresdefault.jpg" alt="SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/Fd8-0EoRCro/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#92</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/Fd8-0EoRCro" target="_blank">SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/9ijQu_GqCCM1LTcmhrYXBDHs2E0LsWFImlygJP2X_EpO2GWcstKZXcHKRoSYkkks0Yo-9oO5Y-I=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Jasmin Arndt</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">25.8M</span> 播放</div>
+      <div class="metric"><span class="val">2.9M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">8.8x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.29%</span> 互动率</div>
+      <div class="metric"><span class="val">74.1K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">情侣(生活人设)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/Fd8-0EoRCro" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@jasminarndt_official/videos/Fd8-0EoRCro" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="CMP" data-lang="EN" data-ai-score="95" data-subs="14000" data-virality="2125.4">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/pd-f3GhuxFU','_blank')">
+    <img src="https://i.ytimg.com/vi/pd-f3GhuxFU/maxresdefault.jpg" alt="The prototype vs the final product 💀🐾 Frenchie edition🐾 You can actually buy thi" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/pd-f3GhuxFU/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#93</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/pd-f3GhuxFU" target="_blank">The prototype vs the final product 💀🐾 Frenchie edition🐾 You can actually buy thi</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/zN-r0LcTylN8xZuU6Oce3MaHxlj1rM5ll-iFqg-jHHQVbQdlPf5bZRf7k2IMQbO0VOnuylzW=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Snoot Supply</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">29.8M</span> 播放</div>
+      <div class="metric"><span class="val">14.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">2125.4x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.28%</span> 互动率</div>
+      <div class="metric"><span class="val">83.2K</span> 点赞</div>
+      <div class="metric"><span class="val">5天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">对比/排行</span>
+<span class="tag tag-hook">钩子:对比对决</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-prod">EDIT</span>
+<span class="tag tag-ai">AI适配:95</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝14,000, 爆款系数2125.4x)；超高爆款系数(2125.4x)；AI动画适配度高(95分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/pd-f3GhuxFU" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@snoot_supply/videos/pd-f3GhuxFU" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="EDU" data-lang="EN" data-ai-score="95" data-subs="9030" data-virality="2824.4">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/4DG9UDWiBGs','_blank')">
+    <img src="https://i.ytimg.com/vi/4DG9UDWiBGs/maxresdefault.jpg" alt="#youtubeshorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/4DG9UDWiBGs/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#94</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/4DG9UDWiBGs" target="_blank">#youtubeshorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_mOK7njiYTxS1YRfX5EKEnoWK4MjMMc3SvkrSpZaaQR4aJKoclq-P-2CE9cVqJSgdiQxg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">factuvfx2m</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">25.5M</span> 播放</div>
+      <div class="metric"><span class="val">9.0K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">2824.4x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.34%</span> 互动率</div>
+      <div class="metric"><span class="val">86.3K</span> 点赞</div>
+      <div class="metric"><span class="val">4天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">科普/知识</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:95</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝9,030, 爆款系数2824.4x)；超高爆款系数(2824.4x)；AI动画适配度高(95分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/4DG9UDWiBGs" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@factuvfx2m/videos/4DG9UDWiBGs" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FOD" data-lang="JA" data-ai-score="60" data-subs="3820000" data-virality="6.8">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/swUfJMwvtiE','_blank')">
+    <img src="https://i.ytimg.com/vi/swUfJMwvtiE/maxresdefault.jpg" alt="Wanna have a match with me? @Izuイズ" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/swUfJMwvtiE/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#95</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/swUfJMwvtiE" target="_blank">Wanna have a match with me? @Izuイズ</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/a5LfYwzyfyHxVSeTF5ZsWKpQUljk508UyvIRP8ZuWHm6g9t18H2OMwxjvpf_pfpFqiHrvDqqDg=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Suzaki_cook</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">25.9M</span> 播放</div>
+      <div class="metric"><span class="val">3.8M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">6.8x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.5%</span> 互动率</div>
+      <div class="metric"><span class="val">130.8K</span> 点赞</div>
+      <div class="metric"><span class="val">6天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">美食</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-char">厨师(职业人设)</span>
+<span class="tag tag-lang">JA</span>
+<span class="tag tag-ai">AI适配:60</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/swUfJMwvtiE" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@suzaki_cook/videos/swUfJMwvtiE" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card" data-niche="FUN" data-lang="EN" data-ai-score="70" data-subs="1890000" data-virality="14.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/pttUQCDc6v8','_blank')">
+    <img src="https://i.ytimg.com/vi/pttUQCDc6v8/maxresdefault.jpg" alt="Coaching teacher | Funny video | Balram thakur #shorts" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/pttUQCDc6v8/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#96</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/pttUQCDc6v8" target="_blank">Coaching teacher | Funny video | Balram thakur #shorts</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/ytc/AIdro_mnq0AIXsGZC-jGW-Y_M292tNxuJrmTktdBmCrsD05_uQ=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Balram Thakur</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">26.6M</span> 播放</div>
+      <div class="metric"><span class="val">1.9M</span> 粉丝</div>
+      <div class="metric hot"><span class="val">14.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.77%</span> 互动率</div>
+      <div class="metric"><span class="val">204.7K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">内容:纯表情/标签</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:70</span>
+</div>
+    
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/pttUQCDc6v8" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@balramthakur01/videos/pttUQCDc6v8" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+<div class="card recommended" data-niche="FUN" data-lang="EN" data-ai-score="80" data-subs="48500" data-virality="505.1">
+  <div class="thumb-wrap" onclick="window.open('https://youtube.com/shorts/EPjsChSFhHY','_blank')">
+    <img src="https://i.ytimg.com/vi/EPjsChSFhHY/maxresdefault.jpg" alt="#funny #comedy #duet #themepark #fun" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/EPjsChSFhHY/hqdefault.jpg'">
+    <div class="play-btn"></div>
+    <div class="rank-badge">#97</div>
+  </div>
+  <div class="card-body">
+    <div class="card-title"><a href="https://youtube.com/shorts/EPjsChSFhHY" target="_blank">#funny #comedy #duet #themepark #fun</a></div>
+    <div class="channel"><img src="https://yt3.ggpht.com/hatLB2MZb6glDOHWYmnr8vOKzHGZv8XtOU5amCowTQY0pWcR42_kKazZ9gid1AOvbFmNBJfw0A=s88-c-k-c0x00ffffff-no-rj" alt=""><span class="channel-name">Susanne</span></div>
+    <div class="metrics">
+      <div class="metric"><span class="val">24.5M</span> 播放</div>
+      <div class="metric"><span class="val">48.5K</span> 粉丝</div>
+      <div class="metric hot"><span class="val">505.1x</span> 爆款系数</div>
+      <div class="metric"><span class="val">0.44%</span> 互动率</div>
+      <div class="metric"><span class="val">106.9K</span> 点赞</div>
+      <div class="metric"><span class="val">3天</span> 已上传</div>
+    </div>
+    <div class="tags"><span class="tag tag-niche">搞笑/整蛊</span>
+<span class="tag tag-hook">钩子:纯表情/标签</span>
+<span class="tag tag-hook">内容:反转/等结尾</span>
+<span class="tag tag-char">Among Us(游戏/动漫IP)</span>
+<span class="tag tag-lang">EN</span>
+<span class="tag tag-ai">AI适配:80</span>
+</div>
+    <div class="reasons">💡 小频道爆款(粉丝48,500, 爆款系数505.1x)；超高爆款系数(505.1x)；AI动画适配度高(80分)</div>
+    <div class="links">
+      <a class="link-btn" href="https://youtube.com/shorts/EPjsChSFhHY" target="_blank">▶ YouTube</a>
+      <a class="link-btn" href="https://www.viewstats.com/@susanne-z9f/videos/EPjsChSFhHY" target="_blank">📊 Viewstats</a>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+
+<div class="footer">
+  Generated by YouTube Shorts Monitor | 2026-12-14 15:14 UTC
+</div>
+
+<script>
+function filterCards(type) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  event.target.classList.add('active');
+  document.querySelectorAll('.card').forEach(card => {
+    let show = true;
+    if (type === 'recommended') show = card.classList.contains('recommended');
+    else if (type === 'high-ai') show = parseInt(card.dataset.aiScore || 0) >= 80;
+    else if (type === 'en') show = ['EN','NO-LANG'].includes(card.dataset.lang);
+    else if (type === 'small') show = parseInt(card.dataset.subs || 0) < 100000 && parseInt(card.dataset.virality || 0) > 50;
+    card.style.display = show ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
